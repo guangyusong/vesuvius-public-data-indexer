@@ -46,34 +46,29 @@ This recovery test passed 10 tests before the package verifier was added; rerun
 `python3 scripts/verify_submission_package.py` after cloning the current bundle.
 Current fresh-clone verification passes the package verifier and 13 unit tests.
 
-## Current Publishing Blocker
+## Publishing Status
 
-The connected GitHub app can read public repositories but could not create a
-branch in public fork `guangyusong/villa`:
+The connected GitHub app could read public repositories but could not create a
+branch in public fork `guangyusong/villa` during the original VM run:
 
 ```text
 403 Resource not accessible by integration
 ```
 
-Local publishing credentials are also unavailable in this environment:
+The standalone helper project has since been published here:
 
-```bash
-command -v gh
-git remote -v
-git config --get credential.helper
+```text
+https://github.com/guangyusong/vesuvius-public-data-indexer
 ```
-
-All three commands produced no usable publishing path. A public URL still
-requires either local GitHub authentication or a manually created/chosen public
-repository.
 
 ## Publish As Standalone Repository
 
-Create an empty public repository named `vesuvius-public-data-indexer`, then:
+The public repository already exists. If it needs to be republished from the
+bundle, push to:
 
 ```bash
 scripts/publish_bundle_to_github.sh \
-  git@github.com:<OWNER>/vesuvius-public-data-indexer.git
+  git@github.com:guangyusong/vesuvius-public-data-indexer.git
 ```
 
 After pushing, use the repository URL in

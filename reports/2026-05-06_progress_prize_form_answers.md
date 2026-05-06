@@ -14,17 +14,8 @@ Vesuvius Public Data Indexer and OME-Zarr Partial-Read Smoke Test
 
 ## Public Link
 
-Placeholder:
-
 ```text
-<PUBLIC_REPOSITORY_OR_PR_URL>
-```
-
-Current local handoff:
-
-```text
-Current HEAD: run `git rev-parse HEAD`
-Bundle: dist/vesuvius-2026-data-indexer-2026-05-06.bundle
+https://github.com/guangyusong/vesuvius-public-data-indexer
 ```
 
 ## Short Description

@@ -39,8 +39,8 @@ official data safely, reproduce a small public-data pipeline, log results under
 | Verify with tests | `python3 -m unittest discover -s tests -v` passes 13 tests. | Satisfied |
 | Verify package-level gates | `python3 scripts/verify_submission_package.py` passes required-file, no-raw-data, index-summary, smoke-report, and unit-test checks. | Satisfied |
 | Local commit snapshot exists | Use `git rev-parse HEAD` for the authoritative current local commit; the verified bundle records the same commit at the time it is regenerated. | Satisfied locally |
-| Final submission has public URL | No public repository or PR URL exists yet. A write attempt through the GitHub connector to create branch `codex/vesuvius-public-data-indexer-2026-05-06` in public fork `guangyusong/villa` failed with `403 Resource not accessible by integration`; local `gh`, git remotes, and credential helper are unavailable. | Missing |
-| Submission form answers drafted | `reports/2026-05-06_progress_prize_form_answers.md` maps the candidate to the official progress-prize criteria, with public URL placeholder. | Satisfied locally |
+| Final submission has public URL | Standalone public repository created after the original VM audit: `https://github.com/guangyusong/vesuvius-public-data-indexer`. | Satisfied |
+| Submission form answers drafted | `reports/2026-05-06_progress_prize_form_answers.md` maps the candidate to the official progress-prize criteria and now includes the public repository URL. | Satisfied |
 
 ## Prompt-to-Artifact Checklist
 
@@ -63,7 +63,7 @@ official data safely, reproduce a small public-data pipeline, log results under
 | Do not create larger GPU machines/new paid services/expensive jobs without report | No cloud or GPU resources were created or started. | Covered |
 | Checkpoint progress under `reports/` | Multiple dated reports under `reports/`; this audit is the latest checkpoint. | Covered |
 | Save state and recovery command if runtime/capacity threatens continuity | `reports/2026-05-06_recovery_and_publish_commands.md` plus verified git bundle. | Covered |
-| Public submission URL | Form draft still contains `<PUBLIC_REPOSITORY_OR_PR_URL>` and no public repo/PR URL exists. | Missing |
+| Public submission URL | Standalone public repository: `https://github.com/guangyusong/vesuvius-public-data-indexer`. | Covered |
 
 ## Verification Commands Run
 

@@ -177,10 +177,10 @@ Manual checks:
 
 ## Gaps Before Submission
 
-- Choose and create the public URL: focused `ScrollPrize/villa` docs PR or
-  standalone open-source repository.
+- Public repository exists:
+  `https://github.com/guangyusong/vesuvius-public-data-indexer`.
+- A focused `ScrollPrize/villa` docs PR remains optional.
 
 ## Next Action
 
-Create the public URL, then run the completion audit against the monthly
-progress-prize submission requirements.
+Use the public repository URL if this is submitted for a monthly progress prize.

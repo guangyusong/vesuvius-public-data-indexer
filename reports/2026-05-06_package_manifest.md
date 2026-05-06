@@ -57,11 +57,15 @@ c82ed9230f52c2d12049af638864edc9ed770e322119547b6006668836163898  reports/2026-0
 - Raw data/model check: `find data models -type f ! -name .gitkeep -print`
   returned no files.
 - Smoke-read output records stats only; no raw chunk bytes were written.
-- The commit is local only; no remote/public URL exists yet.
+- Public repository created after the original local manifest:
+  `https://github.com/guangyusong/vesuvius-public-data-indexer`.
 
 ## Public URL Status
 
-Missing. The next step is to create one of:
+Available:
 
-- a focused `ScrollPrize/villa` PR URL, or
-- a standalone public repository URL.
+```text
+https://github.com/guangyusong/vesuvius-public-data-indexer
+```
+
+A focused `ScrollPrize/villa` PR remains optional.
