@@ -1,0 +1,43 @@
+{
+  "array": {
+    "chunk_count": 54,
+    "chunk_grid": [
+      6,
+      3,
+      3
+    ],
+    "chunks": [
+      128,
+      128,
+      128
+    ],
+    "compressor": null,
+    "dtype": "|u1",
+    "path": "5",
+    "shape": [
+      717,
+      295,
+      295
+    ],
+    "voxel_count": 62396925
+  },
+  "chunk": [
+    0,
+    0,
+    0
+  ],
+  "chunk_url": "https://data.aws.ash2txt.org/samples/PHerc0332/volumes/20231027191953-3.240um-53keV-masked.zarr/5/0/0/0",
+  "generated_at_utc": "2026-05-06T06:16:06+00:00",
+  "index_json": "examples/data_index_PHerc0332.json",
+  "policy": "Fetched one Zarr chunk into memory, computed stats, and did not write raw chunk bytes.",
+  "sample_id": "PHerc0332",
+  "stats": {
+    "byte_count": 2097152,
+    "max": 246,
+    "mean": 24.257693767547607,
+    "min": 0,
+    "sha256": "2937c5757dbd67644f7efac9404a7606d6df75fb4093b9701e23ce15ec704125"
+  },
+  "volume_name": "20231027191953-3.240um-53keV-masked.zarr",
+  "volume_url": "https://data.aws.ash2txt.org/samples/PHerc0332/volumes/20231027191953-3.240um-53keV-masked.zarr/"
+}

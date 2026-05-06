@@ -1,0 +1,5173 @@
+{
+  "base_url": "https://data.aws.ash2txt.org/samples/",
+  "comparison": {
+    "current_generated_at_utc": "2026-05-06T06:13:30+00:00",
+    "previous_generated_at_utc": "2026-05-06T06:08:45+00:00",
+    "samples_added": [],
+    "samples_removed": [],
+    "segments_added": [],
+    "segments_removed": [],
+    "volumes_added": [],
+    "volumes_removed": []
+  },
+  "generated_at_utc": "2026-05-06T06:13:30+00:00",
+  "policy": "Shallow HTTP index only; no CT chunks, archives, TIFF stacks, or model weights downloaded.",
+  "samples": [
+    {
+      "categories": {
+        "photos": {
+          "entries": [
+            {
+              "date": "2026-Feb-18 15:06",
+              "kind": "image",
+              "name": "PHerc0009B_mask.png",
+              "size": "31.1 KiB",
+              "url": "https://data.aws.ash2txt.org/samples/PHerc0009B/photos/PHerc0009B_mask.png"
+            },
+            {
+              "date": "2026-Feb-18 15:06",
+              "kind": "image",
+              "name": "PHerc0009B_photo.jpg",
+              "size": "5.3 MiB",
+              "url": "https://data.aws.ash2txt.org/samples/PHerc0009B/photos/PHerc0009B_photo.jpg"
+            }
+          ],
+          "url": "https://data.aws.ash2txt.org/samples/PHerc0009B/photos/"
+        },
+        "segments": {
+          "entries": [
+            {
+              "date": "2026-Apr-21 15:17",
+              "kind": "directory",
+              "name": "20250510172639",
+              "segment": {
+                "entry_count": 1,
+                "entry_kinds": {
+                  "directory": 1
+                },
+                "files": [],
+                "url": "https://data.aws.ash2txt.org/samples/PHerc0009B/segments/20250510172639/"
+              },
+              "size": "-",
+              "url": "https://data.aws.ash2txt.org/samples/PHerc0009B/segments/20250510172639/"
+            },
+            {
+              "date": "2026-Apr-21 15:17",
+              "kind": "directory",
+              "name": "raw",
+              "size": "-",
+              "url": "https://data.aws.ash2txt.org/samples/PHerc0009B/segments/raw/"
+            }
+          ],
+          "url": "https://data.aws.ash2txt.org/samples/PHerc0009B/segments/"
+        },
+        "volumes": {
+          "entries": [
+            {
+              "date": "2026-Apr-21 15:17",
+              "kind": "zarr",
+              "name": "20250521125136-8.640um-1.2m-116keV-masked.zarr",
+              "scan": {
+                "distance_m": 1.2,
+                "energy_kev": 116.0,
+                "is_masked": true,
+                "scan_id": "20250521125136",
+                "suffix": "-masked",
+                "voxel_size_um": 8.64
+              },
+              "size": "-",
+              "url": "https://data.aws.ash2txt.org/samples/PHerc0009B/volumes/20250521125136-8.640um-1.2m-116keV-masked.zarr/",
+              "warnings": [],
+              "zarr": {
+                "arrays": [
+                  {
+                    "chunk_count": 288300,
+                    "chunk_grid": [
+                      75,
+                      62,
+                      62
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "0",
+                    "shape": [
+                      9598,
+                      7837,
+                      7837
+                    ],
+                    "voxel_count": 589495425262
+                  },
+                  {
+                    "chunk_count": 36518,
+                    "chunk_grid": [
+                      38,
+                      31,
+                      31
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "1",
+                    "shape": [
+                      4799,
+                      3919,
+                      3919
+                    ],
+                    "voxel_count": 73705734239
+                  },
+                  {
+                    "chunk_count": 4864,
+                    "chunk_grid": [
+                      19,
+                      16,
+                      16
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "2",
+                    "shape": [
+                      2400,
+                      1960,
+                      1960
+                    ],
+                    "voxel_count": 9219840000
+                  },
+                  {
+                    "chunk_count": 640,
+                    "chunk_grid": [
+                      10,
+                      8,
+                      8
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "3",
+                    "shape": [
+                      1200,
+                      980,
+                      980
+                    ],
+                    "voxel_count": 1152480000
+                  },
+                  {
+                    "chunk_count": 80,
+                    "chunk_grid": [
+                      5,
+                      4,
+                      4
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "4",
+                    "shape": [
+                      600,
+                      490,
+                      490
+                    ],
+                    "voxel_count": 144060000
+                  },
+                  {
+                    "chunk_count": 12,
+                    "chunk_grid": [
+                      3,
+                      2,
+                      2
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "5",
+                    "shape": [
+                      300,
+                      245,
+                      245
+                    ],
+                    "voxel_count": 18007500
+                  }
+                ],
+                "multiscale_count": 1,
+                "multiscale_paths": [
+                  "0",
+                  "1",
+                  "2",
+                  "3",
+                  "4",
+                  "5"
+                ],
+                "top_level_dirs": [
+                  "0",
+                  "1",
+                  "2",
+                  "3",
+                  "4",
+                  "5"
+                ],
+                "url": "https://data.aws.ash2txt.org/samples/PHerc0009B/volumes/20250521125136-8.640um-1.2m-116keV-masked.zarr/",
+                "zattrs_keys": [
+                  "multiscales"
+                ],
+                "zgroup": {
+                  "zarr_format": 2
+                }
+              }
+            },
+            {
+              "date": "2026-Apr-21 15:17",
+              "kind": "zarr",
+              "name": "20250820154339-2.401um-0.3m-77keV-masked.zarr",
+              "scan": {
+                "distance_m": 0.3,
+                "energy_kev": 77.0,
+                "is_masked": true,
+                "scan_id": "20250820154339",
+                "suffix": "-masked",
+                "voxel_size_um": 2.401
+              },
+              "size": "-",
+              "url": "https://data.aws.ash2txt.org/samples/PHerc0009B/volumes/20250820154339-2.401um-0.3m-77keV-masked.zarr/",
+              "warnings": [],
+              "zarr": {
+                "arrays": [
+                  {
+                    "chunk_count": 11135748,
+                    "chunk_grid": [
+                      228,
+                      221,
+                      221
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "0",
+                    "shape": [
+                      29112,
+                      28259,
+                      28259
+                    ],
+                    "voxel_count": 23248001310072
+                  },
+                  {
+                    "chunk_count": 1404594,
+                    "chunk_grid": [
+                      114,
+                      111,
+                      111
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "1",
+                    "shape": [
+                      14556,
+                      14130,
+                      14130
+                    ],
+                    "voxel_count": 2906205836400
+                  },
+                  {
+                    "chunk_count": 178752,
+                    "chunk_grid": [
+                      57,
+                      56,
+                      56
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "2",
+                    "shape": [
+                      7278,
+                      7065,
+                      7065
+                    ],
+                    "voxel_count": 363275729550
+                  },
+                  {
+                    "chunk_count": 22736,
+                    "chunk_grid": [
+                      29,
+                      28,
+                      28
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "3",
+                    "shape": [
+                      3639,
+                      3533,
+                      3533
+                    ],
+                    "voxel_count": 45422321871
+                  },
+                  {
+                    "chunk_count": 2940,
+                    "chunk_grid": [
+                      15,
+                      14,
+                      14
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "4",
+                    "shape": [
+                      1820,
+                      1767,
+                      1767
+                    ],
+                    "voxel_count": 5682565980
+                  },
+                  {
+                    "chunk_count": 392,
+                    "chunk_grid": [
+                      8,
+                      7,
+                      7
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "5",
+                    "shape": [
+                      910,
+                      884,
+                      884
+                    ],
+                    "voxel_count": 711124960
+                  }
+                ],
+                "multiscale_count": 1,
+                "multiscale_paths": [
+                  "0",
+                  "1",
+                  "2",
+                  "3",
+                  "4",
+                  "5"
+                ],
+                "top_level_dirs": [
+                  "0",
+                  "1",
+                  "2",
+                  "3",
+                  "4",
+                  "5"
+                ],
+                "url": "https://data.aws.ash2txt.org/samples/PHerc0009B/volumes/20250820154339-2.401um-0.3m-77keV-masked.zarr/",
+                "zattrs_keys": [
+                  "multiscales"
+                ],
+                "zgroup": {
+                  "zarr_format": 2
+                }
+              }
+            },
+            {
+              "date": "2026-Apr-21 15:17",
+              "kind": "zarr",
+              "name": "20260319104112-2.401um-0.3m-77keV-masked.zarr",
+              "scan": {
+                "distance_m": 0.3,
+                "energy_kev": 77.0,
+                "is_masked": true,
+                "scan_id": "20260319104112",
+                "suffix": "-masked",
+                "voxel_size_um": 2.401
+              },
+              "size": "-",
+              "url": "https://data.aws.ash2txt.org/samples/PHerc0009B/volumes/20260319104112-2.401um-0.3m-77keV-masked.zarr/",
+              "warnings": [],
+              "zarr": {
+                "arrays": [
+                  {
+                    "chunk_count": 11135748,
+                    "chunk_grid": [
+                      228,
+                      221,
+                      221
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "0",
+                    "shape": [
+                      29112,
+                      28259,
+                      28259
+                    ],
+                    "voxel_count": 23248001310072
+                  },
+                  {
+                    "chunk_count": 1404594,
+                    "chunk_grid": [
+                      114,
+                      111,
+                      111
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "1",
+                    "shape": [
+                      14556,
+                      14130,
+                      14130
+                    ],
+                    "voxel_count": 2906205836400
+                  },
+                  {
+                    "chunk_count": 178752,
+                    "chunk_grid": [
+                      57,
+                      56,
+                      56
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "2",
+                    "shape": [
+                      7278,
+                      7065,
+                      7065
+                    ],
+                    "voxel_count": 363275729550
+                  },
+                  {
+                    "chunk_count": 22736,
+                    "chunk_grid": [
+                      29,
+                      28,
+                      28
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "3",
+                    "shape": [
+                      3639,
+                      3533,
+                      3533
+                    ],
+                    "voxel_count": 45422321871
+                  },
+                  {
+                    "chunk_count": 2940,
+                    "chunk_grid": [
+                      15,
+                      14,
+                      14
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "4",
+                    "shape": [
+                      1820,
+                      1767,
+                      1767
+                    ],
+                    "voxel_count": 5682565980
+                  },
+                  {
+                    "chunk_count": 392,
+                    "chunk_grid": [
+                      8,
+                      7,
+                      7
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "5",
+                    "shape": [
+                      910,
+                      884,
+                      884
+                    ],
+                    "voxel_count": 711124960
+                  }
+                ],
+                "multiscale_count": 1,
+                "multiscale_paths": [
+                  "0",
+                  "1",
+                  "2",
+                  "3",
+                  "4",
+                  "5"
+                ],
+                "top_level_dirs": [
+                  "0",
+                  "1",
+                  "2",
+                  "3",
+                  "4",
+                  "5"
+                ],
+                "url": "https://data.aws.ash2txt.org/samples/PHerc0009B/volumes/20260319104112-2.401um-0.3m-77keV-masked.zarr/",
+                "zattrs_keys": [
+                  "multiscales"
+                ],
+                "zgroup": {
+                  "zarr_format": 2
+                }
+              }
+            }
+          ],
+          "url": "https://data.aws.ash2txt.org/samples/PHerc0009B/volumes/"
+        }
+      },
+      "listed_date": "2026-Apr-21 15:17",
+      "sample_id": "PHerc0009B",
+      "top_level_files": [
+        {
+          "date": "2025-Nov-25 16:15",
+          "kind": "metadata",
+          "name": "LICENSE.txt",
+          "size": "18.9 KiB",
+          "url": "https://data.aws.ash2txt.org/samples/PHerc0009B/LICENSE.txt"
+        }
+      ],
+      "url": "https://data.aws.ash2txt.org/samples/PHerc0009B/"
+    },
+    {
+      "categories": {
+        "representations": {
+          "entries": [
+            {
+              "date": "2026-May-04 16:29",
+              "kind": "directory",
+              "name": "predictions",
+              "size": "-",
+              "url": "https://data.aws.ash2txt.org/samples/PHerc0139/representations/predictions/"
+            }
+          ],
+          "url": "https://data.aws.ash2txt.org/samples/PHerc0139/representations/"
+        },
+        "segments": {
+          "entries": [
+            {
+              "date": "2026-May-04 16:29",
+              "kind": "directory",
+              "name": "20250731173530-z_dbg_gen_01194",
+              "segment": {
+                "entry_count": 3,
+                "entry_kinds": {
+                  "directory": 3
+                },
+                "files": [],
+                "url": "https://data.aws.ash2txt.org/samples/PHerc0139/segments/20250731173530-z_dbg_gen_01194/"
+              },
+              "size": "-",
+              "url": "https://data.aws.ash2txt.org/samples/PHerc0139/segments/20250731173530-z_dbg_gen_01194/"
+            },
+            {
+              "date": "2026-May-04 16:29",
+              "kind": "directory",
+              "name": "20250731174718-z_dbg_gen_01746",
+              "segment": {
+                "entry_count": 3,
+                "entry_kinds": {
+                  "directory": 3
+                },
+                "files": [],
+                "url": "https://data.aws.ash2txt.org/samples/PHerc0139/segments/20250731174718-z_dbg_gen_01746/"
+              },
+              "size": "-",
+              "url": "https://data.aws.ash2txt.org/samples/PHerc0139/segments/20250731174718-z_dbg_gen_01746/"
+            },
+            {
+              "date": "2026-May-04 16:29",
+              "kind": "directory",
+              "name": "20250731180337-z_dbg_gen_01964",
+              "segment": {
+                "entry_count": 3,
+                "entry_kinds": {
+                  "directory": 3
+                },
+                "files": [],
+                "url": "https://data.aws.ash2txt.org/samples/PHerc0139/segments/20250731180337-z_dbg_gen_01964/"
+              },
+              "size": "-",
+              "url": "https://data.aws.ash2txt.org/samples/PHerc0139/segments/20250731180337-z_dbg_gen_01964/"
+            },
+            {
+              "date": "2026-May-04 16:29",
+              "kind": "directory",
+              "name": "20250731185658-z_dbg_gen_09900",
+              "segment": {
+                "entry_count": 3,
+                "entry_kinds": {
+                  "directory": 3
+                },
+                "files": [],
+                "url": "https://data.aws.ash2txt.org/samples/PHerc0139/segments/20250731185658-z_dbg_gen_09900/"
+              },
+              "size": "-",
+              "url": "https://data.aws.ash2txt.org/samples/PHerc0139/segments/20250731185658-z_dbg_gen_09900/"
+            },
+            {
+              "date": "2026-May-04 16:29",
+              "kind": "directory",
+              "name": "20250731194605-z_dbg_gen_05219",
+              "segment": {
+                "entry_count": 3,
+                "entry_kinds": {
+                  "directory": 3
+                },
+                "files": [],
+                "url": "https://data.aws.ash2txt.org/samples/PHerc0139/segments/20250731194605-z_dbg_gen_05219/"
+              },
+              "size": "-",
+              "url": "https://data.aws.ash2txt.org/samples/PHerc0139/segments/20250731194605-z_dbg_gen_05219/"
+            },
+            {
+              "date": "2026-May-04 16:29",
+              "kind": "directory",
+              "name": "20250731211454-z_dbg_gen_06934",
+              "segment": {
+                "entry_count": 3,
+                "entry_kinds": {
+                  "directory": 3
+                },
+                "files": [],
+                "url": "https://data.aws.ash2txt.org/samples/PHerc0139/segments/20250731211454-z_dbg_gen_06934/"
+              },
+              "size": "-",
+              "url": "https://data.aws.ash2txt.org/samples/PHerc0139/segments/20250731211454-z_dbg_gen_06934/"
+            },
+            {
+              "date": "2026-May-04 16:29",
+              "kind": "directory",
+              "name": "20250831074937-auto_trace_20250831004937876",
+              "segment": {
+                "entry_count": 2,
+                "entry_kinds": {
+                  "directory": 2
+                },
+                "files": [],
+                "url": "https://data.aws.ash2txt.org/samples/PHerc0139/segments/20250831074937-auto_trace_20250831004937876/"
+              },
+              "size": "-",
+              "url": "https://data.aws.ash2txt.org/samples/PHerc0139/segments/20250831074937-auto_trace_20250831004937876/"
+            },
+            {
+              "date": "2026-May-04 16:29",
+              "kind": "directory",
+              "name": "20250831074938-auto_trace_20250831004937876_0_fl..>",
+              "segment": {
+                "entry_count": 3,
+                "entry_kinds": {
+                  "directory": 3
+                },
+                "files": [],
+                "url": "https://data.aws.ash2txt.org/samples/PHerc0139/segments/20250831074938-auto_trace_20250831004937876_0_flatboi/"
+              },
+              "size": "-",
+              "url": "https://data.aws.ash2txt.org/samples/PHerc0139/segments/20250831074938-auto_trace_20250831004937876_0_flatboi/"
+            },
+            {
+              "date": "2026-May-04 16:29",
+              "kind": "directory",
+              "name": "20250831074939-auto_trace_20250831004937876_1_fl..>",
+              "segment": {
+                "entry_count": 3,
+                "entry_kinds": {
+                  "directory": 3
+                },
+                "files": [],
+                "url": "https://data.aws.ash2txt.org/samples/PHerc0139/segments/20250831074939-auto_trace_20250831004937876_1_flatboi/"
+              },
+              "size": "-",
+              "url": "https://data.aws.ash2txt.org/samples/PHerc0139/segments/20250831074939-auto_trace_20250831004937876_1_flatboi/"
+            },
+            {
+              "date": "2026-May-04 16:29",
+              "kind": "directory",
+              "name": "20250831074940-auto_trace_20250831004937876_2_fl..>",
+              "segment": {
+                "entry_count": 3,
+                "entry_kinds": {
+                  "directory": 3
+                },
+                "files": [],
+                "url": "https://data.aws.ash2txt.org/samples/PHerc0139/segments/20250831074940-auto_trace_20250831004937876_2_flatboi/"
+              },
+              "size": "-",
+              "url": "https://data.aws.ash2txt.org/samples/PHerc0139/segments/20250831074940-auto_trace_20250831004937876_2_flatboi/"
+            },
+            {
+              "date": "2026-May-04 16:29",
+              "kind": "directory",
+              "name": "20250831074941-auto_trace_20250831004937876_3_fl..>",
+              "segment": {
+                "entry_count": 3,
+                "entry_kinds": {
+                  "directory": 3
+                },
+                "files": [],
+                "url": "https://data.aws.ash2txt.org/samples/PHerc0139/segments/20250831074941-auto_trace_20250831004937876_3_flatboi/"
+              },
+              "size": "-",
+              "url": "https://data.aws.ash2txt.org/samples/PHerc0139/segments/20250831074941-auto_trace_20250831004937876_3_flatboi/"
+            },
+            {
+              "date": "2026-May-04 16:29",
+              "kind": "directory",
+              "name": "20250831074942-auto_trace_20250831004937876_4_fl..>",
+              "segment": {
+                "entry_count": 3,
+                "entry_kinds": {
+                  "directory": 3
+                },
+                "files": [],
+                "url": "https://data.aws.ash2txt.org/samples/PHerc0139/segments/20250831074942-auto_trace_20250831004937876_4_flatboi/"
+              },
+              "size": "-",
+              "url": "https://data.aws.ash2txt.org/samples/PHerc0139/segments/20250831074942-auto_trace_20250831004937876_4_flatboi/"
+            },
+            {
+              "date": "2026-May-04 16:29",
+              "kind": "directory",
+              "name": "20250831074943-auto_trace_20250831004937876_5_fl..>",
+              "segment": {
+                "entry_count": 3,
+                "entry_kinds": {
+                  "directory": 3
+                },
+                "files": [],
+                "url": "https://data.aws.ash2txt.org/samples/PHerc0139/segments/20250831074943-auto_trace_20250831004937876_5_flatboi/"
+              },
+              "size": "-",
+              "url": "https://data.aws.ash2txt.org/samples/PHerc0139/segments/20250831074943-auto_trace_20250831004937876_5_flatboi/"
+            },
+            {
+              "date": "2026-May-04 16:29",
+              "kind": "directory",
+              "name": "20250901200044-auto_grown_20250901130044728",
+              "segment": {
+                "entry_count": 3,
+                "entry_kinds": {
+                  "directory": 3
+                },
+                "files": [],
+                "url": "https://data.aws.ash2txt.org/samples/PHerc0139/segments/20250901200044-auto_grown_20250901130044728/"
+              },
+              "size": "-",
+              "url": "https://data.aws.ash2txt.org/samples/PHerc0139/segments/20250901200044-auto_grown_20250901130044728/"
+            },
+            {
+              "date": "2026-May-04 16:29",
+              "kind": "directory",
+              "name": "20250901225124-auto_grown_20250901155124433",
+              "segment": {
+                "entry_count": 2,
+                "entry_kinds": {
+                  "directory": 2
+                },
+                "files": [],
+                "url": "https://data.aws.ash2txt.org/samples/PHerc0139/segments/20250901225124-auto_grown_20250901155124433/"
+              },
+              "size": "-",
+              "url": "https://data.aws.ash2txt.org/samples/PHerc0139/segments/20250901225124-auto_grown_20250901155124433/"
+            },
+            {
+              "date": "2026-May-04 16:29",
+              "kind": "directory",
+              "name": "20250902015522-auto_grown_20250901185522295",
+              "segment": {
+                "entry_count": 2,
+                "entry_kinds": {
+                  "directory": 2
+                },
+                "files": [],
+                "url": "https://data.aws.ash2txt.org/samples/PHerc0139/segments/20250902015522-auto_grown_20250901185522295/"
+              },
+              "size": "-",
+              "url": "https://data.aws.ash2txt.org/samples/PHerc0139/segments/20250902015522-auto_grown_20250901185522295/"
+            },
+            {
+              "date": "2026-May-04 16:29",
+              "kind": "directory",
+              "name": "20250902225500-auto_grown_20250902155500606",
+              "segment": {
+                "entry_count": 3,
+                "entry_kinds": {
+                  "directory": 3
+                },
+                "files": [],
+                "url": "https://data.aws.ash2txt.org/samples/PHerc0139/segments/20250902225500-auto_grown_20250902155500606/"
+              },
+              "size": "-",
+              "url": "https://data.aws.ash2txt.org/samples/PHerc0139/segments/20250902225500-auto_grown_20250902155500606/"
+            },
+            {
+              "date": "2026-May-04 16:29",
+              "kind": "directory",
+              "name": "20250903202008-auto_grown_20250903132008362",
+              "segment": {
+                "entry_count": 2,
+                "entry_kinds": {
+                  "directory": 2
+                },
+                "files": [],
+                "url": "https://data.aws.ash2txt.org/samples/PHerc0139/segments/20250903202008-auto_grown_20250903132008362/"
+              },
+              "size": "-",
+              "url": "https://data.aws.ash2txt.org/samples/PHerc0139/segments/20250903202008-auto_grown_20250903132008362/"
+            }
+          ],
+          "url": "https://data.aws.ash2txt.org/samples/PHerc0139/segments/"
+        },
+        "volumes": {
+          "entries": [
+            {
+              "date": "2026-May-04 16:29",
+              "kind": "zarr",
+              "name": "20250728140407-9.362um-1.2m-113keV-masked.zarr",
+              "scan": {
+                "distance_m": 1.2,
+                "energy_kev": 113.0,
+                "is_masked": true,
+                "scan_id": "20250728140407",
+                "suffix": "-masked",
+                "voxel_size_um": 9.362
+              },
+              "size": "-",
+              "url": "https://data.aws.ash2txt.org/samples/PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/",
+              "warnings": [],
+              "zarr": {
+                "arrays": [
+                  {
+                    "chunk_count": 443456,
+                    "chunk_grid": [
+                      164,
+                      52,
+                      52
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "0",
+                    "shape": [
+                      20974,
+                      6621,
+                      6621
+                    ],
+                    "voxel_count": 919450682334
+                  },
+                  {
+                    "chunk_count": 55432,
+                    "chunk_grid": [
+                      82,
+                      26,
+                      26
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "1",
+                    "shape": [
+                      10487,
+                      3311,
+                      3311
+                    ],
+                    "voxel_count": 114966055127
+                  },
+                  {
+                    "chunk_count": 6929,
+                    "chunk_grid": [
+                      41,
+                      13,
+                      13
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "2",
+                    "shape": [
+                      5244,
+                      1656,
+                      1656
+                    ],
+                    "voxel_count": 14380809984
+                  },
+                  {
+                    "chunk_count": 1029,
+                    "chunk_grid": [
+                      21,
+                      7,
+                      7
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "3",
+                    "shape": [
+                      2622,
+                      828,
+                      828
+                    ],
+                    "voxel_count": 1797601248
+                  },
+                  {
+                    "chunk_count": 176,
+                    "chunk_grid": [
+                      11,
+                      4,
+                      4
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "4",
+                    "shape": [
+                      1311,
+                      414,
+                      414
+                    ],
+                    "voxel_count": 224700156
+                  },
+                  {
+                    "chunk_count": 24,
+                    "chunk_grid": [
+                      6,
+                      2,
+                      2
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "5",
+                    "shape": [
+                      656,
+                      207,
+                      207
+                    ],
+                    "voxel_count": 28108944
+                  }
+                ],
+                "multiscale_count": 1,
+                "multiscale_paths": [
+                  "0",
+                  "1",
+                  "2",
+                  "3",
+                  "4",
+                  "5"
+                ],
+                "top_level_dirs": [
+                  "0",
+                  "1",
+                  "2",
+                  "3",
+                  "4",
+                  "5"
+                ],
+                "url": "https://data.aws.ash2txt.org/samples/PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/",
+                "zattrs_keys": [
+                  "multiscales"
+                ],
+                "zgroup": {
+                  "zarr_format": 2
+                }
+              }
+            },
+            {
+              "date": "2026-May-04 16:29",
+              "kind": "zarr",
+              "name": "20250820105138-2.403um-0.2m-77keV-masked.zarr",
+              "scan": {
+                "distance_m": 0.2,
+                "energy_kev": 77.0,
+                "is_masked": true,
+                "scan_id": "20250820105138",
+                "suffix": "-masked",
+                "voxel_size_um": 2.403
+              },
+              "size": "-",
+              "url": "https://data.aws.ash2txt.org/samples/PHerc0139/volumes/20250820105138-2.403um-0.2m-77keV-masked.zarr/",
+              "warnings": [],
+              "zarr": {
+                "arrays": [
+                  {
+                    "chunk_count": 6325632,
+                    "chunk_grid": [
+                      152,
+                      204,
+                      204
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "0",
+                    "shape": [
+                      19393,
+                      26105,
+                      26105
+                    ],
+                    "voxel_count": 13215767587825
+                  },
+                  {
+                    "chunk_count": 790704,
+                    "chunk_grid": [
+                      76,
+                      102,
+                      102
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "1",
+                    "shape": [
+                      9697,
+                      13053,
+                      13053
+                    ],
+                    "voxel_count": 1652182704873
+                  },
+                  {
+                    "chunk_count": 98838,
+                    "chunk_grid": [
+                      38,
+                      51,
+                      51
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "2",
+                    "shape": [
+                      4849,
+                      6527,
+                      6527
+                    ],
+                    "voxel_count": 206575783921
+                  },
+                  {
+                    "chunk_count": 12844,
+                    "chunk_grid": [
+                      19,
+                      26,
+                      26
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "3",
+                    "shape": [
+                      2425,
+                      3264,
+                      3264
+                    ],
+                    "voxel_count": 25835212800
+                  },
+                  {
+                    "chunk_count": 1690,
+                    "chunk_grid": [
+                      10,
+                      13,
+                      13
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "4",
+                    "shape": [
+                      1213,
+                      1632,
+                      1632
+                    ],
+                    "voxel_count": 3230733312
+                  },
+                  {
+                    "chunk_count": 245,
+                    "chunk_grid": [
+                      5,
+                      7,
+                      7
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "5",
+                    "shape": [
+                      607,
+                      816,
+                      816
+                    ],
+                    "voxel_count": 404174592
+                  }
+                ],
+                "multiscale_count": 1,
+                "multiscale_paths": [
+                  "0",
+                  "1",
+                  "2",
+                  "3",
+                  "4",
+                  "5"
+                ],
+                "top_level_dirs": [
+                  "0",
+                  "1",
+                  "2",
+                  "3",
+                  "4",
+                  "5"
+                ],
+                "url": "https://data.aws.ash2txt.org/samples/PHerc0139/volumes/20250820105138-2.403um-0.2m-77keV-masked.zarr/",
+                "zattrs_keys": [
+                  "multiscales"
+                ],
+                "zgroup": {
+                  "zarr_format": 2
+                }
+              }
+            },
+            {
+              "date": "2026-May-04 16:29",
+              "kind": "zarr",
+              "name": "20250822062710-2.403um-0.2m-77keV-masked.zarr",
+              "scan": {
+                "distance_m": 0.2,
+                "energy_kev": 77.0,
+                "is_masked": true,
+                "scan_id": "20250822062710",
+                "suffix": "-masked",
+                "voxel_size_um": 2.403
+              },
+              "size": "-",
+              "url": "https://data.aws.ash2txt.org/samples/PHerc0139/volumes/20250822062710-2.403um-0.2m-77keV-masked.zarr/",
+              "warnings": [],
+              "zarr": {
+                "arrays": [
+                  {
+                    "chunk_count": 4952304,
+                    "chunk_grid": [
+                      119,
+                      204,
+                      204
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "0",
+                    "shape": [
+                      15137,
+                      26061,
+                      26061
+                    ],
+                    "voxel_count": 10280682888777
+                  },
+                  {
+                    "chunk_count": 624240,
+                    "chunk_grid": [
+                      60,
+                      102,
+                      102
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "1",
+                    "shape": [
+                      7569,
+                      13031,
+                      13031
+                    ],
+                    "voxel_count": 1285268887809
+                  },
+                  {
+                    "chunk_count": 78030,
+                    "chunk_grid": [
+                      30,
+                      51,
+                      51
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "2",
+                    "shape": [
+                      3785,
+                      6516,
+                      6516
+                    ],
+                    "voxel_count": 160704498960
+                  },
+                  {
+                    "chunk_count": 10140,
+                    "chunk_grid": [
+                      15,
+                      26,
+                      26
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "3",
+                    "shape": [
+                      1893,
+                      3258,
+                      3258
+                    ],
+                    "voxel_count": 20093369652
+                  },
+                  {
+                    "chunk_count": 1352,
+                    "chunk_grid": [
+                      8,
+                      13,
+                      13
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "4",
+                    "shape": [
+                      947,
+                      1629,
+                      1629
+                    ],
+                    "voxel_count": 2512998027
+                  },
+                  {
+                    "chunk_count": 196,
+                    "chunk_grid": [
+                      4,
+                      7,
+                      7
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "5",
+                    "shape": [
+                      474,
+                      815,
+                      815
+                    ],
+                    "voxel_count": 314842650
+                  }
+                ],
+                "multiscale_count": 1,
+                "multiscale_paths": [
+                  "0",
+                  "1",
+                  "2",
+                  "3",
+                  "4",
+                  "5"
+                ],
+                "top_level_dirs": [
+                  "0",
+                  "1",
+                  "2",
+                  "3",
+                  "4",
+                  "5"
+                ],
+                "url": "https://data.aws.ash2txt.org/samples/PHerc0139/volumes/20250822062710-2.403um-0.2m-77keV-masked.zarr/",
+                "zattrs_keys": [
+                  "multiscales"
+                ],
+                "zgroup": {
+                  "zarr_format": 2
+                }
+              }
+            },
+            {
+              "date": "2026-May-04 16:29",
+              "kind": "zarr",
+              "name": "20260102150214-2.399um-0.2m-78keV-masked.zarr",
+              "scan": {
+                "distance_m": 0.2,
+                "energy_kev": 78.0,
+                "is_masked": true,
+                "scan_id": "20260102150214",
+                "suffix": "-masked",
+                "voxel_size_um": 2.399
+              },
+              "size": "-",
+              "url": "https://data.aws.ash2txt.org/samples/PHerc0139/volumes/20260102150214-2.399um-0.2m-78keV-masked.zarr/",
+              "warnings": [],
+              "zarr": {
+                "arrays": [
+                  {
+                    "chunk_count": 26044928,
+                    "chunk_grid": [
+                      602,
+                      208,
+                      208
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "0",
+                    "shape": [
+                      76953,
+                      26511,
+                      26511
+                    ],
+                    "voxel_count": 54085117160313
+                  },
+                  {
+                    "chunk_count": 3255616,
+                    "chunk_grid": [
+                      301,
+                      104,
+                      104
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "1",
+                    "shape": [
+                      38477,
+                      13256,
+                      13256
+                    ],
+                    "voxel_count": 6761237540672
+                  },
+                  {
+                    "chunk_count": 408304,
+                    "chunk_grid": [
+                      151,
+                      52,
+                      52
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "2",
+                    "shape": [
+                      19239,
+                      6628,
+                      6628
+                    ],
+                    "voxel_count": 845176657776
+                  },
+                  {
+                    "chunk_count": 51376,
+                    "chunk_grid": [
+                      76,
+                      26,
+                      26
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "3",
+                    "shape": [
+                      9620,
+                      3314,
+                      3314
+                    ],
+                    "voxel_count": 105652573520
+                  },
+                  {
+                    "chunk_count": 6422,
+                    "chunk_grid": [
+                      38,
+                      13,
+                      13
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "4",
+                    "shape": [
+                      4810,
+                      1657,
+                      1657
+                    ],
+                    "voxel_count": 13206571690
+                  },
+                  {
+                    "chunk_count": 931,
+                    "chunk_grid": [
+                      19,
+                      7,
+                      7
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "5",
+                    "shape": [
+                      2405,
+                      829,
+                      829
+                    ],
+                    "voxel_count": 1652814605
+                  }
+                ],
+                "multiscale_count": 1,
+                "multiscale_paths": [
+                  "0",
+                  "1",
+                  "2",
+                  "3",
+                  "4",
+                  "5"
+                ],
+                "top_level_dirs": [
+                  "0",
+                  "1",
+                  "2",
+                  "3",
+                  "4",
+                  "5"
+                ],
+                "url": "https://data.aws.ash2txt.org/samples/PHerc0139/volumes/20260102150214-2.399um-0.2m-78keV-masked.zarr/",
+                "zattrs_keys": [
+                  "multiscales"
+                ],
+                "zgroup": {
+                  "zarr_format": 2
+                }
+              }
+            },
+            {
+              "date": "2026-May-04 16:29",
+              "kind": "zarr",
+              "name": "20260319133050-2.403um-0.2m-77keV-masked.zarr",
+              "scan": {
+                "distance_m": 0.2,
+                "energy_kev": 77.0,
+                "is_masked": true,
+                "scan_id": "20260319133050",
+                "suffix": "-masked",
+                "voxel_size_um": 2.403
+              },
+              "size": "-",
+              "url": "https://data.aws.ash2txt.org/samples/PHerc0139/volumes/20260319133050-2.403um-0.2m-77keV-masked.zarr/",
+              "warnings": [],
+              "zarr": {
+                "arrays": [
+                  {
+                    "chunk_count": 4952304,
+                    "chunk_grid": [
+                      119,
+                      204,
+                      204
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "0",
+                    "shape": [
+                      15137,
+                      26061,
+                      26061
+                    ],
+                    "voxel_count": 10280682888777
+                  },
+                  {
+                    "chunk_count": 624240,
+                    "chunk_grid": [
+                      60,
+                      102,
+                      102
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "1",
+                    "shape": [
+                      7569,
+                      13031,
+                      13031
+                    ],
+                    "voxel_count": 1285268887809
+                  },
+                  {
+                    "chunk_count": 78030,
+                    "chunk_grid": [
+                      30,
+                      51,
+                      51
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "2",
+                    "shape": [
+                      3785,
+                      6516,
+                      6516
+                    ],
+                    "voxel_count": 160704498960
+                  },
+                  {
+                    "chunk_count": 10140,
+                    "chunk_grid": [
+                      15,
+                      26,
+                      26
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "3",
+                    "shape": [
+                      1893,
+                      3258,
+                      3258
+                    ],
+                    "voxel_count": 20093369652
+                  },
+                  {
+                    "chunk_count": 1352,
+                    "chunk_grid": [
+                      8,
+                      13,
+                      13
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "4",
+                    "shape": [
+                      947,
+                      1629,
+                      1629
+                    ],
+                    "voxel_count": 2512998027
+                  },
+                  {
+                    "chunk_count": 196,
+                    "chunk_grid": [
+                      4,
+                      7,
+                      7
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "5",
+                    "shape": [
+                      474,
+                      815,
+                      815
+                    ],
+                    "voxel_count": 314842650
+                  }
+                ],
+                "multiscale_count": 1,
+                "multiscale_paths": [
+                  "0",
+                  "1",
+                  "2",
+                  "3",
+                  "4",
+                  "5"
+                ],
+                "top_level_dirs": [
+                  "0",
+                  "1",
+                  "2",
+                  "3",
+                  "4",
+                  "5"
+                ],
+                "url": "https://data.aws.ash2txt.org/samples/PHerc0139/volumes/20260319133050-2.403um-0.2m-77keV-masked.zarr/",
+                "zattrs_keys": [
+                  "multiscales"
+                ],
+                "zgroup": {
+                  "zarr_format": 2
+                }
+              }
+            },
+            {
+              "date": "2026-May-04 16:29",
+              "kind": "zarr",
+              "name": "20260319133554-2.403um-0.2m-77keV-masked.zarr",
+              "scan": {
+                "distance_m": 0.2,
+                "energy_kev": 77.0,
+                "is_masked": true,
+                "scan_id": "20260319133554",
+                "suffix": "-masked",
+                "voxel_size_um": 2.403
+              },
+              "size": "-",
+              "url": "https://data.aws.ash2txt.org/samples/PHerc0139/volumes/20260319133554-2.403um-0.2m-77keV-masked.zarr/",
+              "warnings": [],
+              "zarr": {
+                "arrays": [
+                  {
+                    "chunk_count": 6325632,
+                    "chunk_grid": [
+                      152,
+                      204,
+                      204
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "0",
+                    "shape": [
+                      19368,
+                      26105,
+                      26105
+                    ],
+                    "voxel_count": 13198730812200
+                  },
+                  {
+                    "chunk_count": 790704,
+                    "chunk_grid": [
+                      76,
+                      102,
+                      102
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "1",
+                    "shape": [
+                      9684,
+                      13053,
+                      13053
+                    ],
+                    "voxel_count": 1649967754356
+                  },
+                  {
+                    "chunk_count": 98838,
+                    "chunk_grid": [
+                      38,
+                      51,
+                      51
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "2",
+                    "shape": [
+                      4842,
+                      6527,
+                      6527
+                    ],
+                    "voxel_count": 206277571818
+                  },
+                  {
+                    "chunk_count": 12844,
+                    "chunk_grid": [
+                      19,
+                      26,
+                      26
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "3",
+                    "shape": [
+                      2421,
+                      3264,
+                      3264
+                    ],
+                    "voxel_count": 25792598016
+                  },
+                  {
+                    "chunk_count": 1690,
+                    "chunk_grid": [
+                      10,
+                      13,
+                      13
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "4",
+                    "shape": [
+                      1211,
+                      1632,
+                      1632
+                    ],
+                    "voxel_count": 3225406464
+                  },
+                  {
+                    "chunk_count": 245,
+                    "chunk_grid": [
+                      5,
+                      7,
+                      7
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "5",
+                    "shape": [
+                      606,
+                      816,
+                      816
+                    ],
+                    "voxel_count": 403508736
+                  }
+                ],
+                "multiscale_count": 1,
+                "multiscale_paths": [
+                  "0",
+                  "1",
+                  "2",
+                  "3",
+                  "4",
+                  "5"
+                ],
+                "top_level_dirs": [
+                  "0",
+                  "1",
+                  "2",
+                  "3",
+                  "4",
+                  "5"
+                ],
+                "url": "https://data.aws.ash2txt.org/samples/PHerc0139/volumes/20260319133554-2.403um-0.2m-77keV-masked.zarr/",
+                "zattrs_keys": [
+                  "multiscales"
+                ],
+                "zgroup": {
+                  "zarr_format": 2
+                }
+              }
+            },
+            {
+              "date": "2026-May-04 16:29",
+              "kind": "zarr",
+              "name": "20260413113053-1.129um-0.2m-59keV-masked.zarr",
+              "scan": {
+                "distance_m": 0.2,
+                "energy_kev": 59.0,
+                "is_masked": true,
+                "scan_id": "20260413113053",
+                "suffix": "-masked",
+                "voxel_size_um": 1.129
+              },
+              "size": "-",
+              "url": "https://data.aws.ash2txt.org/samples/PHerc0139/volumes/20260413113053-1.129um-0.2m-59keV-masked.zarr/",
+              "warnings": [],
+              "zarr": {
+                "arrays": [
+                  {
+                    "chunk_count": 10773246,
+                    "chunk_grid": [
+                      151,
+                      282,
+                      253
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "0",
+                    "shape": [
+                      19297,
+                      35971,
+                      32318
+                    ],
+                    "voxel_count": 22432970483066
+                  },
+                  {
+                    "chunk_count": 1360932,
+                    "chunk_grid": [
+                      76,
+                      141,
+                      127
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "1",
+                    "shape": [
+                      9649,
+                      17986,
+                      16159
+                    ],
+                    "voxel_count": 2804344583326
+                  },
+                  {
+                    "chunk_count": 172672,
+                    "chunk_grid": [
+                      38,
+                      71,
+                      64
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "2",
+                    "shape": [
+                      4825,
+                      8993,
+                      8080
+                    ],
+                    "voxel_count": 350601098000
+                  },
+                  {
+                    "chunk_count": 21888,
+                    "chunk_grid": [
+                      19,
+                      36,
+                      32
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "3",
+                    "shape": [
+                      2413,
+                      4497,
+                      4040
+                    ],
+                    "voxel_count": 43839094440
+                  },
+                  {
+                    "chunk_count": 2880,
+                    "chunk_grid": [
+                      10,
+                      18,
+                      16
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "4",
+                    "shape": [
+                      1207,
+                      2249,
+                      2020
+                    ],
+                    "voxel_count": 5483376860
+                  },
+                  {
+                    "chunk_count": 360,
+                    "chunk_grid": [
+                      5,
+                      9,
+                      8
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "5",
+                    "shape": [
+                      604,
+                      1125,
+                      1010
+                    ],
+                    "voxel_count": 686295000
+                  }
+                ],
+                "multiscale_count": 1,
+                "multiscale_paths": [
+                  "0",
+                  "1",
+                  "2",
+                  "3",
+                  "4",
+                  "5"
+                ],
+                "top_level_dirs": [
+                  "0",
+                  "1",
+                  "2",
+                  "3",
+                  "4",
+                  "5"
+                ],
+                "url": "https://data.aws.ash2txt.org/samples/PHerc0139/volumes/20260413113053-1.129um-0.2m-59keV-masked.zarr/",
+                "zattrs_keys": [
+                  "multiscales"
+                ],
+                "zgroup": {
+                  "zarr_format": 2
+                }
+              }
+            }
+          ],
+          "url": "https://data.aws.ash2txt.org/samples/PHerc0139/volumes/"
+        }
+      },
+      "listed_date": "2026-Apr-21 15:17",
+      "sample_id": "PHerc0139",
+      "top_level_files": [
+        {
+          "date": "2025-Nov-25 16:15",
+          "kind": "metadata",
+          "name": "LICENSE.txt",
+          "size": "18.9 KiB",
+          "url": "https://data.aws.ash2txt.org/samples/PHerc0139/LICENSE.txt"
+        }
+      ],
+      "url": "https://data.aws.ash2txt.org/samples/PHerc0139/"
+    },
+    {
+      "categories": {
+        "segments": {
+          "entries": [
+            {
+              "date": "2026-Apr-21 15:17",
+              "kind": "directory",
+              "name": "raw",
+              "size": "-",
+              "url": "https://data.aws.ash2txt.org/samples/PHerc0175A/segments/raw/"
+            }
+          ],
+          "url": "https://data.aws.ash2txt.org/samples/PHerc0175A/segments/"
+        },
+        "volumes": {
+          "entries": [
+            {
+              "date": "2026-May-04 16:29",
+              "kind": "zarr",
+              "name": "20250521115057-8.640um-1.2m-116keV-masked.zarr",
+              "scan": {
+                "distance_m": 1.2,
+                "energy_kev": 116.0,
+                "is_masked": true,
+                "scan_id": "20250521115057",
+                "suffix": "-masked",
+                "voxel_size_um": 8.64
+              },
+              "size": "-",
+              "url": "https://data.aws.ash2txt.org/samples/PHerc0175A/volumes/20250521115057-8.640um-1.2m-116keV-masked.zarr/",
+              "warnings": [],
+              "zarr": {
+                "arrays": [
+                  {
+                    "chunk_count": 547600,
+                    "chunk_grid": [
+                      100,
+                      74,
+                      74
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "0",
+                    "shape": [
+                      12748,
+                      9363,
+                      9363
+                    ],
+                    "voxel_count": 1117563223212
+                  },
+                  {
+                    "chunk_count": 68450,
+                    "chunk_grid": [
+                      50,
+                      37,
+                      37
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "1",
+                    "shape": [
+                      6374,
+                      4682,
+                      4682
+                    ],
+                    "voxel_count": 139725244376
+                  },
+                  {
+                    "chunk_count": 9025,
+                    "chunk_grid": [
+                      25,
+                      19,
+                      19
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "2",
+                    "shape": [
+                      3187,
+                      2341,
+                      2341
+                    ],
+                    "voxel_count": 17465655547
+                  },
+                  {
+                    "chunk_count": 1300,
+                    "chunk_grid": [
+                      13,
+                      10,
+                      10
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "3",
+                    "shape": [
+                      1594,
+                      1171,
+                      1171
+                    ],
+                    "voxel_count": 2185758154
+                  },
+                  {
+                    "chunk_count": 175,
+                    "chunk_grid": [
+                      7,
+                      5,
+                      5
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "4",
+                    "shape": [
+                      797,
+                      586,
+                      586
+                    ],
+                    "voxel_count": 273686612
+                  },
+                  {
+                    "chunk_count": 36,
+                    "chunk_grid": [
+                      4,
+                      3,
+                      3
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "5",
+                    "shape": [
+                      399,
+                      293,
+                      293
+                    ],
+                    "voxel_count": 34253751
+                  }
+                ],
+                "multiscale_count": 1,
+                "multiscale_paths": [
+                  "0",
+                  "1",
+                  "2",
+                  "3",
+                  "4",
+                  "5"
+                ],
+                "top_level_dirs": [
+                  "0",
+                  "1",
+                  "2",
+                  "3",
+                  "4",
+                  "5"
+                ],
+                "url": "https://data.aws.ash2txt.org/samples/PHerc0175A/volumes/20250521115057-8.640um-1.2m-116keV-masked.zarr/",
+                "zattrs_keys": [
+                  "multiscales"
+                ],
+                "zgroup": {
+                  "zarr_format": 2
+                }
+              }
+            }
+          ],
+          "url": "https://data.aws.ash2txt.org/samples/PHerc0175A/volumes/"
+        }
+      },
+      "listed_date": "2026-Apr-21 15:17",
+      "sample_id": "PHerc0175A",
+      "top_level_files": [],
+      "url": "https://data.aws.ash2txt.org/samples/PHerc0175A/"
+    },
+    {
+      "categories": {
+        "photos": {
+          "entries": [
+            {
+              "date": "2026-Feb-19 13:49",
+              "kind": "image",
+              "name": "PHerc0332_photo.jpg",
+              "size": "188.9 KiB",
+              "url": "https://data.aws.ash2txt.org/samples/PHerc0332/photos/PHerc0332_photo.jpg"
+            }
+          ],
+          "url": "https://data.aws.ash2txt.org/samples/PHerc0332/photos/"
+        },
+        "segments": {
+          "entries": [
+            {
+              "date": "2026-May-04 16:29",
+              "kind": "directory",
+              "name": "20240711124827-20240618142020",
+              "segment": {
+                "entry_count": 1,
+                "entry_kinds": {
+                  "directory": 1
+                },
+                "files": [],
+                "url": "https://data.aws.ash2txt.org/samples/PHerc0332/segments/20240711124827-20240618142020/"
+              },
+              "size": "-",
+              "url": "https://data.aws.ash2txt.org/samples/PHerc0332/segments/20240711124827-20240618142020/"
+            },
+            {
+              "date": "2026-May-04 16:29",
+              "kind": "directory",
+              "name": "20240828190516-20240716140050",
+              "segment": {
+                "entry_count": 1,
+                "entry_kinds": {
+                  "directory": 1
+                },
+                "files": [],
+                "url": "https://data.aws.ash2txt.org/samples/PHerc0332/segments/20240828190516-20240716140050/"
+              },
+              "size": "-",
+              "url": "https://data.aws.ash2txt.org/samples/PHerc0332/segments/20240828190516-20240716140050/"
+            }
+          ],
+          "url": "https://data.aws.ash2txt.org/samples/PHerc0332/segments/"
+        },
+        "volumes": {
+          "entries": [
+            {
+              "date": "2026-May-04 16:29",
+              "kind": "zarr",
+              "name": "20231027191953-3.240um-53keV-masked.zarr",
+              "scan": {
+                "distance_m": null,
+                "energy_kev": 53.0,
+                "is_masked": true,
+                "scan_id": "20231027191953",
+                "suffix": "-masked",
+                "voxel_size_um": 3.24
+              },
+              "size": "-",
+              "url": "https://data.aws.ash2txt.org/samples/PHerc0332/volumes/20231027191953-3.240um-53keV-masked.zarr/",
+              "warnings": [
+                "filename omits source distance"
+              ],
+              "zarr": {
+                "arrays": [
+                  {
+                    "chunk_count": 985680,
+                    "chunk_grid": [
+                      180,
+                      74,
+                      74
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "0",
+                    "shape": [
+                      22929,
+                      9414,
+                      9414
+                    ],
+                    "voxel_count": 2032045846884
+                  },
+                  {
+                    "chunk_count": 123210,
+                    "chunk_grid": [
+                      90,
+                      37,
+                      37
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "1",
+                    "shape": [
+                      11465,
+                      4707,
+                      4707
+                    ],
+                    "voxel_count": 254016808785
+                  },
+                  {
+                    "chunk_count": 16245,
+                    "chunk_grid": [
+                      45,
+                      19,
+                      19
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "2",
+                    "shape": [
+                      5733,
+                      2354,
+                      2354
+                    ],
+                    "voxel_count": 31768364628
+                  },
+                  {
+                    "chunk_count": 2300,
+                    "chunk_grid": [
+                      23,
+                      10,
+                      10
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "3",
+                    "shape": [
+                      2867,
+                      1177,
+                      1177
+                    ],
+                    "voxel_count": 3971738243
+                  },
+                  {
+                    "chunk_count": 300,
+                    "chunk_grid": [
+                      12,
+                      5,
+                      5
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "4",
+                    "shape": [
+                      1434,
+                      589,
+                      589
+                    ],
+                    "voxel_count": 497484714
+                  },
+                  {
+                    "chunk_count": 54,
+                    "chunk_grid": [
+                      6,
+                      3,
+                      3
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "5",
+                    "shape": [
+                      717,
+                      295,
+                      295
+                    ],
+                    "voxel_count": 62396925
+                  }
+                ],
+                "multiscale_count": 1,
+                "multiscale_paths": [
+                  "0",
+                  "1",
+                  "2",
+                  "3",
+                  "4",
+                  "5"
+                ],
+                "top_level_dirs": [
+                  "0",
+                  "1",
+                  "2",
+                  "3",
+                  "4",
+                  "5"
+                ],
+                "url": "https://data.aws.ash2txt.org/samples/PHerc0332/volumes/20231027191953-3.240um-53keV-masked.zarr/",
+                "zattrs_keys": [
+                  "multiscales"
+                ],
+                "zgroup": {
+                  "zarr_format": 2
+                }
+              }
+            },
+            {
+              "date": "2026-May-04 16:29",
+              "kind": "zarr",
+              "name": "20231117143551-7.910um-53keV-masked.zarr",
+              "scan": {
+                "distance_m": null,
+                "energy_kev": 53.0,
+                "is_masked": true,
+                "scan_id": "20231117143551",
+                "suffix": "-masked",
+                "voxel_size_um": 7.91
+              },
+              "size": "-",
+              "url": "https://data.aws.ash2txt.org/samples/PHerc0332/volumes/20231117143551-7.910um-53keV-masked.zarr/",
+              "warnings": [
+                "filename omits source distance"
+              ],
+              "zarr": {
+                "arrays": [
+                  {
+                    "chunk_count": 58212,
+                    "chunk_grid": [
+                      77,
+                      28,
+                      27
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "0",
+                    "shape": [
+                      9777,
+                      3550,
+                      3400
+                    ],
+                    "voxel_count": 118008390000
+                  },
+                  {
+                    "chunk_count": 7644,
+                    "chunk_grid": [
+                      39,
+                      14,
+                      14
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "1",
+                    "shape": [
+                      4889,
+                      1775,
+                      1700
+                    ],
+                    "voxel_count": 14752557500
+                  },
+                  {
+                    "chunk_count": 980,
+                    "chunk_grid": [
+                      20,
+                      7,
+                      7
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "2",
+                    "shape": [
+                      2445,
+                      888,
+                      850
+                    ],
+                    "voxel_count": 1845486000
+                  },
+                  {
+                    "chunk_count": 160,
+                    "chunk_grid": [
+                      10,
+                      4,
+                      4
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "3",
+                    "shape": [
+                      1223,
+                      444,
+                      425
+                    ],
+                    "voxel_count": 230780100
+                  },
+                  {
+                    "chunk_count": 20,
+                    "chunk_grid": [
+                      5,
+                      2,
+                      2
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "4",
+                    "shape": [
+                      612,
+                      222,
+                      213
+                    ],
+                    "voxel_count": 28939032
+                  },
+                  {
+                    "chunk_count": 3,
+                    "chunk_grid": [
+                      3,
+                      1,
+                      1
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "5",
+                    "shape": [
+                      306,
+                      111,
+                      107
+                    ],
+                    "voxel_count": 3634362
+                  }
+                ],
+                "multiscale_count": 1,
+                "multiscale_paths": [
+                  "0",
+                  "1",
+                  "2",
+                  "3",
+                  "4",
+                  "5"
+                ],
+                "top_level_dirs": [
+                  "0",
+                  "1",
+                  "2",
+                  "3",
+                  "4",
+                  "5"
+                ],
+                "url": "https://data.aws.ash2txt.org/samples/PHerc0332/volumes/20231117143551-7.910um-53keV-masked.zarr/",
+                "zattrs_keys": [
+                  "multiscales"
+                ],
+                "zgroup": {
+                  "zarr_format": 2
+                }
+              }
+            },
+            {
+              "date": "2026-May-04 16:29",
+              "kind": "zarr",
+              "name": "20231201141544-3.240um-70keV-masked.zarr",
+              "scan": {
+                "distance_m": null,
+                "energy_kev": 70.0,
+                "is_masked": true,
+                "scan_id": "20231201141544",
+                "suffix": "-masked",
+                "voxel_size_um": 3.24
+              },
+              "size": "-",
+              "url": "https://data.aws.ash2txt.org/samples/PHerc0332/volumes/20231201141544-3.240um-70keV-masked.zarr/",
+              "warnings": [
+                "filename omits source distance"
+              ],
+              "zarr": {
+                "arrays": [
+                  {
+                    "chunk_count": 985680,
+                    "chunk_grid": [
+                      180,
+                      74,
+                      74
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "0",
+                    "shape": [
+                      22929,
+                      9414,
+                      9414
+                    ],
+                    "voxel_count": 2032045846884
+                  },
+                  {
+                    "chunk_count": 123210,
+                    "chunk_grid": [
+                      90,
+                      37,
+                      37
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "1",
+                    "shape": [
+                      11465,
+                      4707,
+                      4707
+                    ],
+                    "voxel_count": 254016808785
+                  },
+                  {
+                    "chunk_count": 16245,
+                    "chunk_grid": [
+                      45,
+                      19,
+                      19
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "2",
+                    "shape": [
+                      5733,
+                      2354,
+                      2354
+                    ],
+                    "voxel_count": 31768364628
+                  },
+                  {
+                    "chunk_count": 2300,
+                    "chunk_grid": [
+                      23,
+                      10,
+                      10
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "3",
+                    "shape": [
+                      2867,
+                      1177,
+                      1177
+                    ],
+                    "voxel_count": 3971738243
+                  },
+                  {
+                    "chunk_count": 300,
+                    "chunk_grid": [
+                      12,
+                      5,
+                      5
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "4",
+                    "shape": [
+                      1434,
+                      589,
+                      589
+                    ],
+                    "voxel_count": 497484714
+                  },
+                  {
+                    "chunk_count": 54,
+                    "chunk_grid": [
+                      6,
+                      3,
+                      3
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "5",
+                    "shape": [
+                      717,
+                      295,
+                      295
+                    ],
+                    "voxel_count": 62396925
+                  }
+                ],
+                "multiscale_count": 1,
+                "multiscale_paths": [
+                  "0",
+                  "1",
+                  "2",
+                  "3",
+                  "4",
+                  "5"
+                ],
+                "top_level_dirs": [
+                  "0",
+                  "1",
+                  "2",
+                  "3",
+                  "4",
+                  "5"
+                ],
+                "url": "https://data.aws.ash2txt.org/samples/PHerc0332/volumes/20231201141544-3.240um-70keV-masked.zarr/",
+                "zattrs_keys": [
+                  "multiscales"
+                ],
+                "zgroup": {
+                  "zarr_format": 2
+                }
+              }
+            },
+            {
+              "date": "2026-May-04 16:29",
+              "kind": "zarr",
+              "name": "20251211183505-2.399um-0.2m-78keV-masked.zarr",
+              "scan": {
+                "distance_m": 0.2,
+                "energy_kev": 78.0,
+                "is_masked": true,
+                "scan_id": "20251211183505",
+                "suffix": "-masked",
+                "voxel_size_um": 2.399
+              },
+              "size": "-",
+              "url": "https://data.aws.ash2txt.org/samples/PHerc0332/volumes/20251211183505-2.399um-0.2m-78keV-masked.zarr/",
+              "warnings": [],
+              "zarr": {
+                "arrays": [
+                  {
+                    "chunk_count": 4043888,
+                    "chunk_grid": [
+                      263,
+                      124,
+                      124
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "0",
+                    "shape": [
+                      33592,
+                      15761,
+                      15761
+                    ],
+                    "voxel_count": 8344559192632
+                  },
+                  {
+                    "chunk_count": 507408,
+                    "chunk_grid": [
+                      132,
+                      62,
+                      62
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "1",
+                    "shape": [
+                      16796,
+                      7881,
+                      7881
+                    ],
+                    "voxel_count": 1043202264156
+                  },
+                  {
+                    "chunk_count": 63426,
+                    "chunk_grid": [
+                      66,
+                      31,
+                      31
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "2",
+                    "shape": [
+                      8398,
+                      3941,
+                      3941
+                    ],
+                    "voxel_count": 130433377438
+                  },
+                  {
+                    "chunk_count": 8448,
+                    "chunk_grid": [
+                      33,
+                      16,
+                      16
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "3",
+                    "shape": [
+                      4199,
+                      1971,
+                      1971
+                    ],
+                    "voxel_count": 16312447359
+                  },
+                  {
+                    "chunk_count": 1088,
+                    "chunk_grid": [
+                      17,
+                      8,
+                      8
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "4",
+                    "shape": [
+                      2100,
+                      986,
+                      986
+                    ],
+                    "voxel_count": 2041611600
+                  },
+                  {
+                    "chunk_count": 144,
+                    "chunk_grid": [
+                      9,
+                      4,
+                      4
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "5",
+                    "shape": [
+                      1050,
+                      493,
+                      493
+                    ],
+                    "voxel_count": 255201450
+                  }
+                ],
+                "multiscale_count": 1,
+                "multiscale_paths": [
+                  "0",
+                  "1",
+                  "2",
+                  "3",
+                  "4",
+                  "5"
+                ],
+                "top_level_dirs": [
+                  "0",
+                  "1",
+                  "2",
+                  "3",
+                  "4",
+                  "5"
+                ],
+                "url": "https://data.aws.ash2txt.org/samples/PHerc0332/volumes/20251211183505-2.399um-0.2m-78keV-masked.zarr/",
+                "zattrs_keys": [
+                  "multiscales"
+                ],
+                "zgroup": {
+                  "zarr_format": 2
+                }
+              }
+            },
+            {
+              "date": "2025-Dec-04 11:03",
+              "kind": "zarr_zip",
+              "name": "20231117143551-7.910um-53keV-masked.zarr.zip",
+              "scan": {
+                "distance_m": null,
+                "energy_kev": 53.0,
+                "is_masked": true,
+                "scan_id": "20231117143551",
+                "suffix": "-masked",
+                "voxel_size_um": 7.91
+              },
+              "size": "49.8 GiB",
+              "url": "https://data.aws.ash2txt.org/samples/PHerc0332/volumes/20231117143551-7.910um-53keV-masked.zarr.zip"
+            },
+            {
+              "date": "2025-Dec-04 15:21",
+              "kind": "zarr_zip",
+              "name": "20231201141544-3.240um-70keV-masked.zarr.zip",
+              "scan": {
+                "distance_m": null,
+                "energy_kev": 70.0,
+                "is_masked": true,
+                "scan_id": "20231201141544",
+                "suffix": "-masked",
+                "voxel_size_um": 3.24
+              },
+              "size": "709.3 GiB",
+              "url": "https://data.aws.ash2txt.org/samples/PHerc0332/volumes/20231201141544-3.240um-70keV-masked.zarr.zip"
+            }
+          ],
+          "url": "https://data.aws.ash2txt.org/samples/PHerc0332/volumes/"
+        }
+      },
+      "listed_date": "2026-Apr-21 15:17",
+      "sample_id": "PHerc0332",
+      "top_level_files": [],
+      "url": "https://data.aws.ash2txt.org/samples/PHerc0332/"
+    },
+    {
+      "categories": {
+        "photos": {
+          "entries": [
+            {
+              "date": "2026-Feb-18 15:06",
+              "kind": "image",
+              "name": "PHerc1447_mask.png",
+              "size": "41.2 KiB",
+              "url": "https://data.aws.ash2txt.org/samples/PHerc1447/photos/PHerc1447_mask.png"
+            },
+            {
+              "date": "2026-Feb-18 15:06",
+              "kind": "image",
+              "name": "PHerc1447_photo.jpg",
+              "size": "6.9 MiB",
+              "url": "https://data.aws.ash2txt.org/samples/PHerc1447/photos/PHerc1447_photo.jpg"
+            }
+          ],
+          "url": "https://data.aws.ash2txt.org/samples/PHerc1447/photos/"
+        },
+        "segments": {
+          "entries": [
+            {
+              "date": "2026-Apr-21 15:17",
+              "kind": "directory",
+              "name": "20250702235910-auto_grown_20250702235910292",
+              "segment": {
+                "entry_count": 2,
+                "entry_kinds": {
+                  "directory": 2
+                },
+                "files": [],
+                "url": "https://data.aws.ash2txt.org/samples/PHerc1447/segments/20250702235910-auto_grown_20250702235910292/"
+              },
+              "size": "-",
+              "url": "https://data.aws.ash2txt.org/samples/PHerc1447/segments/20250702235910-auto_grown_20250702235910292/"
+            },
+            {
+              "date": "2026-Apr-21 15:17",
+              "kind": "directory",
+              "name": "20250703025628-auto_grown_20250703025628283",
+              "segment": {
+                "entry_count": 2,
+                "entry_kinds": {
+                  "directory": 2
+                },
+                "files": [],
+                "url": "https://data.aws.ash2txt.org/samples/PHerc1447/segments/20250703025628-auto_grown_20250703025628283/"
+              },
+              "size": "-",
+              "url": "https://data.aws.ash2txt.org/samples/PHerc1447/segments/20250703025628-auto_grown_20250703025628283/"
+            },
+            {
+              "date": "2026-Apr-21 15:17",
+              "kind": "directory",
+              "name": "20250703034159-auto_grown_20250703034159599",
+              "segment": {
+                "entry_count": 2,
+                "entry_kinds": {
+                  "directory": 2
+                },
+                "files": [],
+                "url": "https://data.aws.ash2txt.org/samples/PHerc1447/segments/20250703034159-auto_grown_20250703034159599/"
+              },
+              "size": "-",
+              "url": "https://data.aws.ash2txt.org/samples/PHerc1447/segments/20250703034159-auto_grown_20250703034159599/"
+            },
+            {
+              "date": "2026-Apr-21 15:17",
+              "kind": "directory",
+              "name": "20251105093211-z_dbg_gen_00320",
+              "segment": {
+                "entry_count": 2,
+                "entry_kinds": {
+                  "directory": 2
+                },
+                "files": [],
+                "url": "https://data.aws.ash2txt.org/samples/PHerc1447/segments/20251105093211-z_dbg_gen_00320/"
+              },
+              "size": "-",
+              "url": "https://data.aws.ash2txt.org/samples/PHerc1447/segments/20251105093211-z_dbg_gen_00320/"
+            },
+            {
+              "date": "2026-Apr-21 15:17",
+              "kind": "directory",
+              "name": "raw",
+              "size": "-",
+              "url": "https://data.aws.ash2txt.org/samples/PHerc1447/segments/raw/"
+            }
+          ],
+          "url": "https://data.aws.ash2txt.org/samples/PHerc1447/segments/"
+        },
+        "volumes": {
+          "entries": [
+            {
+              "date": "2026-May-04 16:29",
+              "kind": "zarr",
+              "name": "20250521151220-8.640um-1.2m-116keV-masked.zarr",
+              "scan": {
+                "distance_m": 1.2,
+                "energy_kev": 116.0,
+                "is_masked": true,
+                "scan_id": "20250521151220",
+                "suffix": "-masked",
+                "voxel_size_um": 8.64
+              },
+              "size": "-",
+              "url": "https://data.aws.ash2txt.org/samples/PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/",
+              "warnings": [],
+              "zarr": {
+                "arrays": [
+                  {
+                    "chunk_count": 827640,
+                    "chunk_grid": [
+                      190,
+                      66,
+                      66
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "0",
+                    "shape": [
+                      24297,
+                      8343,
+                      8343
+                    ],
+                    "voxel_count": 1691208453753
+                  },
+                  {
+                    "chunk_count": 103455,
+                    "chunk_grid": [
+                      95,
+                      33,
+                      33
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "1",
+                    "shape": [
+                      12149,
+                      4172,
+                      4172
+                    ],
+                    "voxel_count": 211460440016
+                  },
+                  {
+                    "chunk_count": 13872,
+                    "chunk_grid": [
+                      48,
+                      17,
+                      17
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "2",
+                    "shape": [
+                      6075,
+                      2086,
+                      2086
+                    ],
+                    "voxel_count": 26434730700
+                  },
+                  {
+                    "chunk_count": 1944,
+                    "chunk_grid": [
+                      24,
+                      9,
+                      9
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "3",
+                    "shape": [
+                      3038,
+                      1043,
+                      1043
+                    ],
+                    "voxel_count": 3304885262
+                  },
+                  {
+                    "chunk_count": 300,
+                    "chunk_grid": [
+                      12,
+                      5,
+                      5
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "4",
+                    "shape": [
+                      1519,
+                      522,
+                      522
+                    ],
+                    "voxel_count": 413903196
+                  },
+                  {
+                    "chunk_count": 54,
+                    "chunk_grid": [
+                      6,
+                      3,
+                      3
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "5",
+                    "shape": [
+                      760,
+                      261,
+                      261
+                    ],
+                    "voxel_count": 51771960
+                  }
+                ],
+                "multiscale_count": 1,
+                "multiscale_paths": [
+                  "0",
+                  "1",
+                  "2",
+                  "3",
+                  "4",
+                  "5"
+                ],
+                "top_level_dirs": [
+                  "0",
+                  "1",
+                  "2",
+                  "3",
+                  "4",
+                  "5"
+                ],
+                "url": "https://data.aws.ash2txt.org/samples/PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/",
+                "zattrs_keys": [
+                  "multiscales"
+                ],
+                "zgroup": {
+                  "zarr_format": 2
+                }
+              }
+            }
+          ],
+          "url": "https://data.aws.ash2txt.org/samples/PHerc1447/volumes/"
+        }
+      },
+      "listed_date": "2026-Apr-21 15:17",
+      "sample_id": "PHerc1447",
+      "top_level_files": [],
+      "url": "https://data.aws.ash2txt.org/samples/PHerc1447/"
+    },
+    {
+      "categories": {
+        "photos": {
+          "entries": [
+            {
+              "date": "2026-Feb-19 13:49",
+              "kind": "image",
+              "name": "PHerc1667_photo.jpg",
+              "size": "236.8 KiB",
+              "url": "https://data.aws.ash2txt.org/samples/PHerc1667/photos/PHerc1667_photo.jpg"
+            }
+          ],
+          "url": "https://data.aws.ash2txt.org/samples/PHerc1667/photos/"
+        },
+        "segments": {
+          "entries": [
+            {
+              "date": "2026-May-04 16:29",
+              "kind": "directory",
+              "name": "20231210132040",
+              "segment": {
+                "entry_count": 2,
+                "entry_kinds": {
+                  "directory": 2
+                },
+                "files": [],
+                "url": "https://data.aws.ash2txt.org/samples/PHerc1667/segments/20231210132040/"
+              },
+              "size": "-",
+              "url": "https://data.aws.ash2txt.org/samples/PHerc1667/segments/20231210132040/"
+            },
+            {
+              "date": "2026-May-04 16:29",
+              "kind": "directory",
+              "name": "20240304141531",
+              "segment": {
+                "entry_count": 2,
+                "entry_kinds": {
+                  "directory": 2
+                },
+                "files": [],
+                "url": "https://data.aws.ash2txt.org/samples/PHerc1667/segments/20240304141531/"
+              },
+              "size": "-",
+              "url": "https://data.aws.ash2txt.org/samples/PHerc1667/segments/20240304141531/"
+            },
+            {
+              "date": "2026-May-04 16:29",
+              "kind": "directory",
+              "name": "20240304144031",
+              "segment": {
+                "entry_count": 2,
+                "entry_kinds": {
+                  "directory": 2
+                },
+                "files": [],
+                "url": "https://data.aws.ash2txt.org/samples/PHerc1667/segments/20240304144031/"
+              },
+              "size": "-",
+              "url": "https://data.aws.ash2txt.org/samples/PHerc1667/segments/20240304144031/"
+            },
+            {
+              "date": "2026-May-04 16:29",
+              "kind": "directory",
+              "name": "20240304161941",
+              "segment": {
+                "entry_count": 2,
+                "entry_kinds": {
+                  "directory": 2
+                },
+                "files": [],
+                "url": "https://data.aws.ash2txt.org/samples/PHerc1667/segments/20240304161941/"
+              },
+              "size": "-",
+              "url": "https://data.aws.ash2txt.org/samples/PHerc1667/segments/20240304161941/"
+            }
+          ],
+          "url": "https://data.aws.ash2txt.org/samples/PHerc1667/segments/"
+        },
+        "volumes": {
+          "entries": [
+            {
+              "date": "2026-May-04 16:29",
+              "kind": "zarr",
+              "name": "20231107190228-3.240um-88keV-masked.zarr",
+              "scan": {
+                "distance_m": null,
+                "energy_kev": 88.0,
+                "is_masked": true,
+                "scan_id": "20231107190228",
+                "suffix": "-masked",
+                "voxel_size_um": 3.24
+              },
+              "size": "-",
+              "url": "https://data.aws.ash2txt.org/samples/PHerc1667/volumes/20231107190228-3.240um-88keV-masked.zarr/",
+              "warnings": [
+                "filename omits source distance"
+              ],
+              "zarr": {
+                "arrays": [
+                  {
+                    "chunk_count": 826560,
+                    "chunk_grid": [
+                      205,
+                      63,
+                      64
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "0",
+                    "shape": [
+                      26132,
+                      7960,
+                      8120
+                    ],
+                    "voxel_count": 1689047046400
+                  },
+                  {
+                    "chunk_count": 105472,
+                    "chunk_grid": [
+                      103,
+                      32,
+                      32
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "1",
+                    "shape": [
+                      13066,
+                      3980,
+                      4060
+                    ],
+                    "voxel_count": 211130880800
+                  },
+                  {
+                    "chunk_count": 13312,
+                    "chunk_grid": [
+                      52,
+                      16,
+                      16
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "2",
+                    "shape": [
+                      6533,
+                      1990,
+                      2030
+                    ],
+                    "voxel_count": 26391360100
+                  },
+                  {
+                    "chunk_count": 1664,
+                    "chunk_grid": [
+                      26,
+                      8,
+                      8
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "3",
+                    "shape": [
+                      3267,
+                      995,
+                      1015
+                    ],
+                    "voxel_count": 3299424975
+                  },
+                  {
+                    "chunk_count": 208,
+                    "chunk_grid": [
+                      13,
+                      4,
+                      4
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "4",
+                    "shape": [
+                      1634,
+                      498,
+                      508
+                    ],
+                    "voxel_count": 413375856
+                  },
+                  {
+                    "chunk_count": 28,
+                    "chunk_grid": [
+                      7,
+                      2,
+                      2
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "5",
+                    "shape": [
+                      817,
+                      249,
+                      254
+                    ],
+                    "voxel_count": 51671982
+                  }
+                ],
+                "multiscale_count": 1,
+                "multiscale_paths": [
+                  "0",
+                  "1",
+                  "2",
+                  "3",
+                  "4",
+                  "5"
+                ],
+                "top_level_dirs": [
+                  "0",
+                  "1",
+                  "2",
+                  "3",
+                  "4",
+                  "5"
+                ],
+                "url": "https://data.aws.ash2txt.org/samples/PHerc1667/volumes/20231107190228-3.240um-88keV-masked.zarr/",
+                "zattrs_keys": [
+                  "multiscales"
+                ],
+                "zgroup": {
+                  "zarr_format": 2
+                }
+              }
+            },
+            {
+              "date": "2026-May-04 16:29",
+              "kind": "zarr",
+              "name": "20231117161658-7.910um-53keV-masked.zarr",
+              "scan": {
+                "distance_m": null,
+                "energy_kev": 53.0,
+                "is_masked": true,
+                "scan_id": "20231117161658",
+                "suffix": "-masked",
+                "voxel_size_um": 7.91
+              },
+              "size": "-",
+              "url": "https://data.aws.ash2txt.org/samples/PHerc1667/volumes/20231117161658-7.910um-53keV-masked.zarr/",
+              "warnings": [
+                "filename omits source distance"
+              ],
+              "zarr": {
+                "arrays": [
+                  {
+                    "chunk_count": 64152,
+                    "chunk_grid": [
+                      88,
+                      27,
+                      27
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "0",
+                    "shape": [
+                      11173,
+                      3340,
+                      3440
+                    ],
+                    "voxel_count": 128373300800
+                  },
+                  {
+                    "chunk_count": 8624,
+                    "chunk_grid": [
+                      44,
+                      14,
+                      14
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "1",
+                    "shape": [
+                      5587,
+                      1670,
+                      1720
+                    ],
+                    "voxel_count": 16048098800
+                  },
+                  {
+                    "chunk_count": 1078,
+                    "chunk_grid": [
+                      22,
+                      7,
+                      7
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "2",
+                    "shape": [
+                      2794,
+                      835,
+                      860
+                    ],
+                    "voxel_count": 2006371400
+                  },
+                  {
+                    "chunk_count": 176,
+                    "chunk_grid": [
+                      11,
+                      4,
+                      4
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "3",
+                    "shape": [
+                      1397,
+                      418,
+                      430
+                    ],
+                    "voxel_count": 251096780
+                  },
+                  {
+                    "chunk_count": 24,
+                    "chunk_grid": [
+                      6,
+                      2,
+                      2
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "4",
+                    "shape": [
+                      699,
+                      209,
+                      215
+                    ],
+                    "voxel_count": 31409565
+                  },
+                  {
+                    "chunk_count": 3,
+                    "chunk_grid": [
+                      3,
+                      1,
+                      1
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "5",
+                    "shape": [
+                      350,
+                      105,
+                      108
+                    ],
+                    "voxel_count": 3969000
+                  }
+                ],
+                "multiscale_count": 1,
+                "multiscale_paths": [
+                  "0",
+                  "1",
+                  "2",
+                  "3",
+                  "4",
+                  "5"
+                ],
+                "top_level_dirs": [
+                  "0",
+                  "1",
+                  "2",
+                  "3",
+                  "4",
+                  "5"
+                ],
+                "url": "https://data.aws.ash2txt.org/samples/PHerc1667/volumes/20231117161658-7.910um-53keV-masked.zarr/",
+                "zattrs_keys": [
+                  "multiscales"
+                ],
+                "zgroup": {
+                  "zarr_format": 2
+                }
+              }
+            },
+            {
+              "date": "2025-Dec-04 15:20",
+              "kind": "zarr_zip",
+              "name": "20231107190228-3.240um-88keV-masked.zarr.zip",
+              "scan": {
+                "distance_m": null,
+                "energy_kev": 88.0,
+                "is_masked": true,
+                "scan_id": "20231107190228",
+                "suffix": "-masked",
+                "voxel_size_um": 3.24
+              },
+              "size": "675.9 GiB",
+              "url": "https://data.aws.ash2txt.org/samples/PHerc1667/volumes/20231107190228-3.240um-88keV-masked.zarr.zip"
+            },
+            {
+              "date": "2025-Dec-04 11:03",
+              "kind": "zarr_zip",
+              "name": "20231117161658-7.910um-53keV-masked.zarr.zip",
+              "scan": {
+                "distance_m": null,
+                "energy_kev": 53.0,
+                "is_masked": true,
+                "scan_id": "20231117161658",
+                "suffix": "-masked",
+                "voxel_size_um": 7.91
+              },
+              "size": "39.5 GiB",
+              "url": "https://data.aws.ash2txt.org/samples/PHerc1667/volumes/20231117161658-7.910um-53keV-masked.zarr.zip"
+            }
+          ],
+          "url": "https://data.aws.ash2txt.org/samples/PHerc1667/volumes/"
+        }
+      },
+      "listed_date": "2026-Apr-21 15:17",
+      "sample_id": "PHerc1667",
+      "top_level_files": [],
+      "url": "https://data.aws.ash2txt.org/samples/PHerc1667/"
+    },
+    {
+      "categories": {
+        "photos": {
+          "entries": [
+            {
+              "date": "2026-Mar-17 15:32",
+              "kind": "image",
+              "name": "PHercParis4_photo.jpg",
+              "size": "663.1 KiB",
+              "url": "https://data.aws.ash2txt.org/samples/PHercParis4/photos/PHercParis4_photo.jpg"
+            }
+          ],
+          "url": "https://data.aws.ash2txt.org/samples/PHercParis4/photos/"
+        },
+        "segments": {
+          "entries": [
+            {
+              "date": "2026-Apr-21 15:17",
+              "kind": "directory",
+              "name": "20230702185753",
+              "segment": {
+                "entry_count": 3,
+                "entry_kinds": {
+                  "directory": 3
+                },
+                "files": [],
+                "url": "https://data.aws.ash2txt.org/samples/PHercParis4/segments/20230702185753/"
+              },
+              "size": "-",
+              "url": "https://data.aws.ash2txt.org/samples/PHercParis4/segments/20230702185753/"
+            },
+            {
+              "date": "2026-Apr-21 15:17",
+              "kind": "directory",
+              "name": "20230929220926",
+              "segment": {
+                "entry_count": 3,
+                "entry_kinds": {
+                  "directory": 3
+                },
+                "files": [],
+                "url": "https://data.aws.ash2txt.org/samples/PHercParis4/segments/20230929220926/"
+              },
+              "size": "-",
+              "url": "https://data.aws.ash2txt.org/samples/PHercParis4/segments/20230929220926/"
+            },
+            {
+              "date": "2026-Apr-21 15:17",
+              "kind": "directory",
+              "name": "20231005123336",
+              "segment": {
+                "entry_count": 3,
+                "entry_kinds": {
+                  "directory": 3
+                },
+                "files": [],
+                "url": "https://data.aws.ash2txt.org/samples/PHercParis4/segments/20231005123336/"
+              },
+              "size": "-",
+              "url": "https://data.aws.ash2txt.org/samples/PHercParis4/segments/20231005123336/"
+            },
+            {
+              "date": "2026-Apr-21 15:17",
+              "kind": "directory",
+              "name": "20231007101619",
+              "segment": {
+                "entry_count": 3,
+                "entry_kinds": {
+                  "directory": 3
+                },
+                "files": [],
+                "url": "https://data.aws.ash2txt.org/samples/PHercParis4/segments/20231007101619/"
+              },
+              "size": "-",
+              "url": "https://data.aws.ash2txt.org/samples/PHercParis4/segments/20231007101619/"
+            },
+            {
+              "date": "2026-Apr-21 15:17",
+              "kind": "directory",
+              "name": "20231012184424",
+              "segment": {
+                "entry_count": 3,
+                "entry_kinds": {
+                  "directory": 3
+                },
+                "files": [],
+                "url": "https://data.aws.ash2txt.org/samples/PHercParis4/segments/20231012184424/"
+              },
+              "size": "-",
+              "url": "https://data.aws.ash2txt.org/samples/PHercParis4/segments/20231012184424/"
+            },
+            {
+              "date": "2026-Apr-21 15:17",
+              "kind": "directory",
+              "name": "20231016151002",
+              "segment": {
+                "entry_count": 3,
+                "entry_kinds": {
+                  "directory": 3
+                },
+                "files": [],
+                "url": "https://data.aws.ash2txt.org/samples/PHercParis4/segments/20231016151002/"
+              },
+              "size": "-",
+              "url": "https://data.aws.ash2txt.org/samples/PHercParis4/segments/20231016151002/"
+            },
+            {
+              "date": "2026-Apr-21 15:17",
+              "kind": "directory",
+              "name": "20231022170901",
+              "segment": {
+                "entry_count": 3,
+                "entry_kinds": {
+                  "directory": 3
+                },
+                "files": [],
+                "url": "https://data.aws.ash2txt.org/samples/PHercParis4/segments/20231022170901/"
+              },
+              "size": "-",
+              "url": "https://data.aws.ash2txt.org/samples/PHercParis4/segments/20231022170901/"
+            },
+            {
+              "date": "2026-Apr-21 15:17",
+              "kind": "directory",
+              "name": "20231031143852",
+              "segment": {
+                "entry_count": 3,
+                "entry_kinds": {
+                  "directory": 3
+                },
+                "files": [],
+                "url": "https://data.aws.ash2txt.org/samples/PHercParis4/segments/20231031143852/"
+              },
+              "size": "-",
+              "url": "https://data.aws.ash2txt.org/samples/PHercParis4/segments/20231031143852/"
+            },
+            {
+              "date": "2026-Apr-21 15:17",
+              "kind": "directory",
+              "name": "20231106155351",
+              "segment": {
+                "entry_count": 3,
+                "entry_kinds": {
+                  "directory": 3
+                },
+                "files": [],
+                "url": "https://data.aws.ash2txt.org/samples/PHercParis4/segments/20231106155351/"
+              },
+              "size": "-",
+              "url": "https://data.aws.ash2txt.org/samples/PHercParis4/segments/20231106155351/"
+            },
+            {
+              "date": "2026-Apr-21 15:17",
+              "kind": "directory",
+              "name": "20231210121321",
+              "segment": {
+                "entry_count": 3,
+                "entry_kinds": {
+                  "directory": 3
+                },
+                "files": [],
+                "url": "https://data.aws.ash2txt.org/samples/PHercParis4/segments/20231210121321/"
+              },
+              "size": "-",
+              "url": "https://data.aws.ash2txt.org/samples/PHercParis4/segments/20231210121321/"
+            },
+            {
+              "date": "2026-Apr-21 15:17",
+              "kind": "directory",
+              "name": "20231221180251",
+              "segment": {
+                "entry_count": 3,
+                "entry_kinds": {
+                  "directory": 3
+                },
+                "files": [],
+                "url": "https://data.aws.ash2txt.org/samples/PHercParis4/segments/20231221180251/"
+              },
+              "size": "-",
+              "url": "https://data.aws.ash2txt.org/samples/PHercParis4/segments/20231221180251/"
+            }
+          ],
+          "url": "https://data.aws.ash2txt.org/samples/PHercParis4/segments/"
+        },
+        "volumes": {
+          "entries": [
+            {
+              "date": "2026-Apr-21 15:17",
+              "kind": "zarr",
+              "name": "20230205180739-7.910um-54keV-masked.zarr",
+              "scan": {
+                "distance_m": null,
+                "energy_kev": 54.0,
+                "is_masked": true,
+                "scan_id": "20230205180739",
+                "suffix": "-masked",
+                "voxel_size_um": 7.91
+              },
+              "size": "-",
+              "url": "https://data.aws.ash2txt.org/samples/PHercParis4/volumes/20230205180739-7.910um-54keV-masked.zarr/",
+              "warnings": [
+                "filename omits source distance"
+              ],
+              "zarr": {
+                "arrays": [
+                  {
+                    "chunk_count": 444416,
+                    "chunk_grid": [
+                      112,
+                      62,
+                      64
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "0",
+                    "shape": [
+                      14258,
+                      7888,
+                      8096
+                    ],
+                    "voxel_count": 910533673984
+                  },
+                  {
+                    "chunk_count": 55552,
+                    "chunk_grid": [
+                      56,
+                      31,
+                      32
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "1",
+                    "shape": [
+                      7129,
+                      3944,
+                      4048
+                    ],
+                    "voxel_count": 113816709248
+                  },
+                  {
+                    "chunk_count": 7168,
+                    "chunk_grid": [
+                      28,
+                      16,
+                      16
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "2",
+                    "shape": [
+                      3565,
+                      1972,
+                      2024
+                    ],
+                    "voxel_count": 14229084320
+                  },
+                  {
+                    "chunk_count": 896,
+                    "chunk_grid": [
+                      14,
+                      8,
+                      8
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "3",
+                    "shape": [
+                      1783,
+                      986,
+                      1012
+                    ],
+                    "voxel_count": 1779134456
+                  },
+                  {
+                    "chunk_count": 112,
+                    "chunk_grid": [
+                      7,
+                      4,
+                      4
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "4",
+                    "shape": [
+                      892,
+                      493,
+                      506
+                    ],
+                    "voxel_count": 222516536
+                  },
+                  {
+                    "chunk_count": 16,
+                    "chunk_grid": [
+                      4,
+                      2,
+                      2
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "5",
+                    "shape": [
+                      446,
+                      247,
+                      253
+                    ],
+                    "voxel_count": 27870986
+                  }
+                ],
+                "multiscale_count": 1,
+                "multiscale_paths": [
+                  "0",
+                  "1",
+                  "2",
+                  "3",
+                  "4",
+                  "5"
+                ],
+                "top_level_dirs": [
+                  "0",
+                  "1",
+                  "2",
+                  "3",
+                  "4",
+                  "5"
+                ],
+                "url": "https://data.aws.ash2txt.org/samples/PHercParis4/volumes/20230205180739-7.910um-54keV-masked.zarr/",
+                "zattrs_keys": [
+                  "multiscales"
+                ],
+                "zgroup": {
+                  "zarr_format": 2
+                }
+              }
+            },
+            {
+              "date": "2026-Apr-21 15:17",
+              "kind": "zarr",
+              "name": "20230206171837-7.910um-54keV-masked.zarr",
+              "scan": {
+                "distance_m": null,
+                "energy_kev": 54.0,
+                "is_masked": true,
+                "scan_id": "20230206171837",
+                "suffix": "-masked",
+                "voxel_size_um": 7.91
+              },
+              "size": "-",
+              "url": "https://data.aws.ash2txt.org/samples/PHercParis4/volumes/20230206171837-7.910um-54keV-masked.zarr/",
+              "warnings": [
+                "filename omits source distance"
+              ],
+              "zarr": {
+                "arrays": [
+                  {
+                    "chunk_count": 334490,
+                    "chunk_grid": [
+                      83,
+                      62,
+                      65
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "0",
+                    "shape": [
+                      10529,
+                      7812,
+                      8316
+                    ],
+                    "voxel_count": 684012189168
+                  },
+                  {
+                    "chunk_count": 42966,
+                    "chunk_grid": [
+                      42,
+                      31,
+                      33
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "1",
+                    "shape": [
+                      5265,
+                      3906,
+                      4158
+                    ],
+                    "voxel_count": 85509644220
+                  },
+                  {
+                    "chunk_count": 5712,
+                    "chunk_grid": [
+                      21,
+                      16,
+                      17
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "2",
+                    "shape": [
+                      2633,
+                      1953,
+                      2079
+                    ],
+                    "voxel_count": 10690735671
+                  },
+                  {
+                    "chunk_count": 792,
+                    "chunk_grid": [
+                      11,
+                      8,
+                      9
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "3",
+                    "shape": [
+                      1317,
+                      977,
+                      1040
+                    ],
+                    "voxel_count": 1338177360
+                  },
+                  {
+                    "chunk_count": 120,
+                    "chunk_grid": [
+                      6,
+                      4,
+                      5
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "4",
+                    "shape": [
+                      659,
+                      489,
+                      520
+                    ],
+                    "voxel_count": 167570520
+                  },
+                  {
+                    "chunk_count": 18,
+                    "chunk_grid": [
+                      3,
+                      2,
+                      3
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "5",
+                    "shape": [
+                      330,
+                      245,
+                      260
+                    ],
+                    "voxel_count": 21021000
+                  }
+                ],
+                "multiscale_count": 1,
+                "multiscale_paths": [
+                  "0",
+                  "1",
+                  "2",
+                  "3",
+                  "4",
+                  "5"
+                ],
+                "top_level_dirs": [
+                  "0",
+                  "1",
+                  "2",
+                  "3",
+                  "4",
+                  "5"
+                ],
+                "url": "https://data.aws.ash2txt.org/samples/PHercParis4/volumes/20230206171837-7.910um-54keV-masked.zarr/",
+                "zattrs_keys": [
+                  "multiscales"
+                ],
+                "zgroup": {
+                  "zarr_format": 2
+                }
+              }
+            },
+            {
+              "date": "2026-Apr-21 15:17",
+              "kind": "zarr",
+              "name": "20260310170716-45.532um-11.0m-74keV-masked.zarr",
+              "scan": {
+                "distance_m": 11.0,
+                "energy_kev": 74.0,
+                "is_masked": true,
+                "scan_id": "20260310170716",
+                "suffix": "-masked",
+                "voxel_size_um": 45.532
+              },
+              "size": "-",
+              "url": "https://data.aws.ash2txt.org/samples/PHercParis4/volumes/20260310170716-45.532um-11.0m-74keV-masked.zarr/",
+              "warnings": [],
+              "zarr": {
+                "arrays": [
+                  {
+                    "chunk_count": 10368,
+                    "chunk_grid": [
+                      32,
+                      18,
+                      18
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "0",
+                    "shape": [
+                      4071,
+                      2264,
+                      2264
+                    ],
+                    "voxel_count": 20866708416
+                  },
+                  {
+                    "chunk_count": 1296,
+                    "chunk_grid": [
+                      16,
+                      9,
+                      9
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "1",
+                    "shape": [
+                      2036,
+                      1132,
+                      1132
+                    ],
+                    "voxel_count": 2608979264
+                  },
+                  {
+                    "chunk_count": 200,
+                    "chunk_grid": [
+                      8,
+                      5,
+                      5
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "2",
+                    "shape": [
+                      1018,
+                      566,
+                      566
+                    ],
+                    "voxel_count": 326122408
+                  },
+                  {
+                    "chunk_count": 36,
+                    "chunk_grid": [
+                      4,
+                      3,
+                      3
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "3",
+                    "shape": [
+                      509,
+                      283,
+                      283
+                    ],
+                    "voxel_count": 40765301
+                  },
+                  {
+                    "chunk_count": 8,
+                    "chunk_grid": [
+                      2,
+                      2,
+                      2
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "4",
+                    "shape": [
+                      255,
+                      142,
+                      142
+                    ],
+                    "voxel_count": 5141820
+                  },
+                  {
+                    "chunk_count": 1,
+                    "chunk_grid": [
+                      1,
+                      1,
+                      1
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "5",
+                    "shape": [
+                      128,
+                      71,
+                      71
+                    ],
+                    "voxel_count": 645248
+                  }
+                ],
+                "multiscale_count": 1,
+                "multiscale_paths": [
+                  "0",
+                  "1",
+                  "2",
+                  "3",
+                  "4",
+                  "5"
+                ],
+                "top_level_dirs": [
+                  "0",
+                  "1",
+                  "2",
+                  "3",
+                  "4",
+                  "5"
+                ],
+                "url": "https://data.aws.ash2txt.org/samples/PHercParis4/volumes/20260310170716-45.532um-11.0m-74keV-masked.zarr/",
+                "zattrs_keys": [
+                  "multiscales"
+                ],
+                "zgroup": {
+                  "zarr_format": 2
+                }
+              }
+            },
+            {
+              "date": "2026-Apr-21 15:17",
+              "kind": "zarr",
+              "name": "20260310173927-45.532um-11.0m-110keV-masked.zarr",
+              "scan": {
+                "distance_m": 11.0,
+                "energy_kev": 110.0,
+                "is_masked": true,
+                "scan_id": "20260310173927",
+                "suffix": "-masked",
+                "voxel_size_um": 45.532
+              },
+              "size": "-",
+              "url": "https://data.aws.ash2txt.org/samples/PHercParis4/volumes/20260310173927-45.532um-11.0m-110keV-masked.zarr/",
+              "warnings": [],
+              "zarr": {
+                "arrays": [
+                  {
+                    "chunk_count": 10368,
+                    "chunk_grid": [
+                      32,
+                      18,
+                      18
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "0",
+                    "shape": [
+                      4066,
+                      2264,
+                      2264
+                    ],
+                    "voxel_count": 20841079936
+                  },
+                  {
+                    "chunk_count": 1296,
+                    "chunk_grid": [
+                      16,
+                      9,
+                      9
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "1",
+                    "shape": [
+                      2033,
+                      1132,
+                      1132
+                    ],
+                    "voxel_count": 2605134992
+                  },
+                  {
+                    "chunk_count": 200,
+                    "chunk_grid": [
+                      8,
+                      5,
+                      5
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "2",
+                    "shape": [
+                      1017,
+                      566,
+                      566
+                    ],
+                    "voxel_count": 325802052
+                  },
+                  {
+                    "chunk_count": 36,
+                    "chunk_grid": [
+                      4,
+                      3,
+                      3
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "3",
+                    "shape": [
+                      509,
+                      283,
+                      283
+                    ],
+                    "voxel_count": 40765301
+                  },
+                  {
+                    "chunk_count": 8,
+                    "chunk_grid": [
+                      2,
+                      2,
+                      2
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "4",
+                    "shape": [
+                      255,
+                      142,
+                      142
+                    ],
+                    "voxel_count": 5141820
+                  },
+                  {
+                    "chunk_count": 1,
+                    "chunk_grid": [
+                      1,
+                      1,
+                      1
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "5",
+                    "shape": [
+                      128,
+                      71,
+                      71
+                    ],
+                    "voxel_count": 645248
+                  }
+                ],
+                "multiscale_count": 1,
+                "multiscale_paths": [
+                  "0",
+                  "1",
+                  "2",
+                  "3",
+                  "4",
+                  "5"
+                ],
+                "top_level_dirs": [
+                  "0",
+                  "1",
+                  "2",
+                  "3",
+                  "4",
+                  "5"
+                ],
+                "url": "https://data.aws.ash2txt.org/samples/PHercParis4/volumes/20260310173927-45.532um-11.0m-110keV-masked.zarr/",
+                "zattrs_keys": [
+                  "multiscales"
+                ],
+                "zgroup": {
+                  "zarr_format": 2
+                }
+              }
+            },
+            {
+              "date": "2026-Apr-21 15:17",
+              "kind": "zarr",
+              "name": "20260323153942-2.400um-0.2m-137keV-masked.zarr",
+              "scan": {
+                "distance_m": 0.2,
+                "energy_kev": 137.0,
+                "is_masked": true,
+                "scan_id": "20260323153942",
+                "suffix": "-masked",
+                "voxel_size_um": 2.4
+              },
+              "size": "-",
+              "url": "https://data.aws.ash2txt.org/samples/PHercParis4/volumes/20260323153942-2.400um-0.2m-137keV-masked.zarr/",
+              "warnings": [],
+              "zarr": {
+                "arrays": [
+                  {
+                    "chunk_count": 226512,
+                    "chunk_grid": [
+                      52,
+                      66,
+                      66
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "0",
+                    "shape": [
+                      6625,
+                      8431,
+                      8431
+                    ],
+                    "voxel_count": 470916666625
+                  },
+                  {
+                    "chunk_count": 28314,
+                    "chunk_grid": [
+                      26,
+                      33,
+                      33
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "1",
+                    "shape": [
+                      3313,
+                      4216,
+                      4216
+                    ],
+                    "voxel_count": 58887435328
+                  },
+                  {
+                    "chunk_count": 3757,
+                    "chunk_grid": [
+                      13,
+                      17,
+                      17
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "2",
+                    "shape": [
+                      1657,
+                      2108,
+                      2108
+                    ],
+                    "voxel_count": 7363151248
+                  },
+                  {
+                    "chunk_count": 567,
+                    "chunk_grid": [
+                      7,
+                      9,
+                      9
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "3",
+                    "shape": [
+                      829,
+                      1054,
+                      1054
+                    ],
+                    "voxel_count": 920949364
+                  },
+                  {
+                    "chunk_count": 100,
+                    "chunk_grid": [
+                      4,
+                      5,
+                      5
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "4",
+                    "shape": [
+                      415,
+                      527,
+                      527
+                    ],
+                    "voxel_count": 115257535
+                  },
+                  {
+                    "chunk_count": 18,
+                    "chunk_grid": [
+                      2,
+                      3,
+                      3
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "5",
+                    "shape": [
+                      208,
+                      264,
+                      264
+                    ],
+                    "voxel_count": 14496768
+                  }
+                ],
+                "multiscale_count": 1,
+                "multiscale_paths": [
+                  "0",
+                  "1",
+                  "2",
+                  "3",
+                  "4",
+                  "5"
+                ],
+                "top_level_dirs": [
+                  "0",
+                  "1",
+                  "2",
+                  "3",
+                  "4",
+                  "5"
+                ],
+                "url": "https://data.aws.ash2txt.org/samples/PHercParis4/volumes/20260323153942-2.400um-0.2m-137keV-masked.zarr/",
+                "zattrs_keys": [
+                  "multiscales"
+                ],
+                "zgroup": {
+                  "zarr_format": 2
+                }
+              }
+            },
+            {
+              "date": "2026-Apr-21 15:17",
+              "kind": "zarr",
+              "name": "20260411134726-2.400um-0.2m-78keV-masked.zarr",
+              "scan": {
+                "distance_m": 0.2,
+                "energy_kev": 78.0,
+                "is_masked": true,
+                "scan_id": "20260411134726",
+                "suffix": "-masked",
+                "voxel_size_um": 2.4
+              },
+              "size": "-",
+              "url": "https://data.aws.ash2txt.org/samples/PHercParis4/volumes/20260411134726-2.400um-0.2m-78keV-masked.zarr/",
+              "warnings": [],
+              "zarr": {
+                "arrays": [
+                  {
+                    "chunk_count": 38862848,
+                    "chunk_grid": [
+                      593,
+                      256,
+                      256
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "0",
+                    "shape": [
+                      75784,
+                      32693,
+                      32693
+                    ],
+                    "voxel_count": 81000383158216
+                  },
+                  {
+                    "chunk_count": 4866048,
+                    "chunk_grid": [
+                      297,
+                      128,
+                      128
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "1",
+                    "shape": [
+                      37892,
+                      16347,
+                      16347
+                    ],
+                    "voxel_count": 10125667305828
+                  },
+                  {
+                    "chunk_count": 610304,
+                    "chunk_grid": [
+                      149,
+                      64,
+                      64
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "2",
+                    "shape": [
+                      18946,
+                      8174,
+                      8174
+                    ],
+                    "voxel_count": 1265863273096
+                  },
+                  {
+                    "chunk_count": 76800,
+                    "chunk_grid": [
+                      75,
+                      32,
+                      32
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "3",
+                    "shape": [
+                      9473,
+                      4087,
+                      4087
+                    ],
+                    "voxel_count": 158232909137
+                  },
+                  {
+                    "chunk_count": 9728,
+                    "chunk_grid": [
+                      38,
+                      16,
+                      16
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "4",
+                    "shape": [
+                      4737,
+                      2044,
+                      2044
+                    ],
+                    "voxel_count": 19790882832
+                  },
+                  {
+                    "chunk_count": 1216,
+                    "chunk_grid": [
+                      19,
+                      8,
+                      8
+                    ],
+                    "chunks": [
+                      128,
+                      128,
+                      128
+                    ],
+                    "compressor": null,
+                    "dtype": "|u1",
+                    "path": "5",
+                    "shape": [
+                      2369,
+                      1022,
+                      1022
+                    ],
+                    "voxel_count": 2474382596
+                  }
+                ],
+                "multiscale_count": 1,
+                "multiscale_paths": [
+                  "0",
+                  "1",
+                  "2",
+                  "3",
+                  "4",
+                  "5"
+                ],
+                "top_level_dirs": [
+                  "0",
+                  "1",
+                  "2",
+                  "3",
+                  "4",
+                  "5"
+                ],
+                "url": "https://data.aws.ash2txt.org/samples/PHercParis4/volumes/20260411134726-2.400um-0.2m-78keV-masked.zarr/",
+                "zattrs_keys": [
+                  "multiscales"
+                ],
+                "zgroup": {
+                  "zarr_format": 2
+                }
+              }
+            }
+          ],
+          "url": "https://data.aws.ash2txt.org/samples/PHercParis4/volumes/"
+        }
+      },
+      "listed_date": "2026-Apr-21 15:17",
+      "sample_id": "PHercParis4",
+      "top_level_files": [],
+      "url": "https://data.aws.ash2txt.org/samples/PHercParis4/"
+    }
+  ],
+  "summary": {
+    "sample_count": 7,
+    "segment_directory_count": 43,
+    "warnings": {
+      "filename omits source distance": 7
+    },
+    "zarr_archive_count": 4,
+    "zarr_root_count": 24
+  }
+}
